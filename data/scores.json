@@ -1,6 +1,6 @@
 {
-  "asof": "2026-11-27",
-  "generated_at_utc": "2026-11-28T18:20:12+00:00",
+  "asof": "2026-12-01",
+  "generated_at_utc": "2026-12-02T08:08:00+00:00",
   "refresh_policy": {
     "mode": "scheduled_static_publication",
     "stale_after_business_days": 1,
@@ -8,111 +8,111 @@
   },
   "scopes": {
     "sp500": {
-      "panic": 76.4,
-      "fundamentals": 67.6,
-      "fundamental_discrepancy": 44.0,
+      "panic": 59.9,
+      "fundamentals": 64.7,
+      "fundamental_discrepancy": 24.6,
       "coverage": {
         "panic_pct": 100.0,
         "panic_ready": true,
-        "panic_asof": "2026-11-27",
+        "panic_asof": "2026-12-01",
         "fundamentals_pct": 57,
-        "fundamentals_common_weight_pct": 56.6,
+        "fundamentals_common_weight_pct": 57.0,
         "fundamentals_common_cohort_pct": 100.0,
         "fundamentals_ready": true,
-        "entry_history_snapshot_count": 15,
+        "entry_history_snapshot_count": 16,
         "entry_history_snapshot_minimum": 64
       },
       "quadrant": {
-        "code": "golden",
-        "label": "CANDIDATE DISLOCATION: elevated stress, resilient consensus revisions",
-        "transition": "held"
+        "code": "normal",
+        "label": "NORMAL: lower stress, resilient consensus revisions",
+        "transition": "exited"
       },
-      "verdict": "Panic 76 / Consensus Earnings Health 68. Candidate dislocation for valuation and risk review, not an automatic deployment signal.",
+      "verdict": "Panic 60 / Consensus Earnings Health 65. Sentiment offers no edge; decisions belong to stock selection.",
       "analyst_eps": {
-        "analyst_eps_target_weight_pct": 56.6,
-        "analyst_eps_revision_30d_coverage_pct": 56.6,
-        "analyst_eps_revision_60d_coverage_pct": 56.6,
-        "analyst_eps_revision_90d_coverage_pct": 56.6,
-        "analyst_eps_common_coverage_pct": 56.6,
+        "analyst_eps_target_weight_pct": 57.0,
+        "analyst_eps_revision_30d_coverage_pct": 57.0,
+        "analyst_eps_revision_60d_coverage_pct": 57.0,
+        "analyst_eps_revision_90d_coverage_pct": 57.0,
+        "analyst_eps_common_coverage_pct": 57.0,
         "analyst_eps_common_cohort_pct": 100.0,
         "n_analyst_trends": 30,
         "analyst_eps_effective_name_count": 15.6,
-        "analyst_eps_owned_30d_coverage_pct": 48.2,
-        "analyst_eps_owned_60d_coverage_pct": 45.4,
-        "analyst_eps_owned_90d_coverage_pct": 0.0,
-        "analyst_eps_owned_common_coverage_pct": 0.0,
-        "analyst_eps_revision_30d_pct": 0.869,
-        "analyst_eps_revision_60d_pct": 1.733,
-        "analyst_eps_revision_90d_pct": 3.564,
+        "analyst_eps_owned_30d_coverage_pct": 48.8,
+        "analyst_eps_owned_60d_coverage_pct": 46.6,
+        "analyst_eps_owned_90d_coverage_pct": 45.3,
+        "analyst_eps_owned_common_coverage_pct": 44.8,
+        "analyst_eps_revision_30d_pct": 0.887,
+        "analyst_eps_revision_60d_pct": 1.644,
+        "analyst_eps_revision_90d_pct": 2.594,
         "analyst_eps_up_breadth_30d_pct": 56.7,
         "analyst_eps_neutral_breadth_30d_pct": 20.0,
         "analyst_eps_down_breadth_30d_pct": 23.3,
         "analyst_eps_name_breadth_30d_pct": 66.7,
-        "analyst_eps_cap_weighted_breadth_30d_pct": 61.5,
+        "analyst_eps_cap_weighted_breadth_30d_pct": 70.1,
         "analyst_eps_sector_coverage_pct": 100.0,
-        "analyst_eps_sector_breadth_30d_pct": 71.2,
-        "analyst_eps_revision_breadth_30d_pct": 69.0,
-        "analyst_eps_revision_7d_pct": -0.062
+        "analyst_eps_sector_breadth_30d_pct": 63.4,
+        "analyst_eps_revision_breadth_30d_pct": 65.0,
+        "analyst_eps_revision_7d_pct": 0.083
       },
       "components": {
         "panic": {
-          "term_structure": 95.9,
-          "credit_velocity": 98.6,
-          "vvix": 78.2,
-          "breadth": 49.8,
-          "put_call": 40.7
+          "term_structure": 74.3,
+          "credit_velocity": 91.9,
+          "vvix": 34.9,
+          "breadth": 52.6,
+          "put_call": 31.5
         },
         "fundamentals": {
-          "revision_score": 66.7,
-          "revision_breadth": 69.0
+          "revision_score": 64.6,
+          "revision_breadth": 65.0
         },
         "entry": {
-          "forward_pe": 17.61,
-          "equity_risk_premium_pts": 0.83,
-          "trailing_pe": 22.49
+          "forward_pe": 17.93,
+          "equity_risk_premium_pts": 0.65,
+          "trailing_pe": 22.91
         }
       },
       "data_quality": {
         "constituent_hash": "92f18fe157f6ff216331fdcde2b56e98b5b57df5361a41fd365818df896e67e5",
         "constituent_count": 503,
         "market_cap_proxy_count": 503,
-        "constituent_price_count": 502,
-        "constituent_price_coverage_pct": 99.8,
+        "constituent_price_count": 503,
+        "constituent_price_coverage_pct": 100.0,
         "eps_source": "yfinance_market_cap_proxy_ranked_92f18fe157f6",
-        "eps_observation_date": "2026-11-27",
-        "eps_revision_basis": "vendor",
+        "eps_observation_date": "2026-12-01",
+        "eps_revision_basis": "mixed",
         "panic_components": {
           "term_structure": {
             "source": "Cboe official daily closes (VIX9D / VIX3M)",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 25.0
           },
           "credit_velocity": {
             "source": "FRED BAMLH0A0HYM2",
-            "observation_date": "2026-11-26",
+            "observation_date": "2026-11-30",
             "stale_business_days": 1,
             "fresh": true,
             "weight_pct": 22.0
           },
           "vvix": {
             "source": "Yahoo Finance adjusted close (^VVIX)",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 20.0
           },
           "breadth": {
             "source": "Yahoo Finance constituent adjusted closes",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 18.0
           },
           "put_call": {
             "source": "Cboe Equity Put/Call Ratio",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 15.0
@@ -121,18 +121,18 @@
       }
     },
     "ndx100": {
-      "panic": 79.3,
-      "fundamentals": 75.8,
-      "fundamental_discrepancy": 55.1,
+      "panic": 73.4,
+      "fundamentals": 76.4,
+      "fundamental_discrepancy": 49.8,
       "coverage": {
         "panic_pct": 100.0,
         "panic_ready": true,
-        "panic_asof": "2026-11-27",
+        "panic_asof": "2026-12-01",
         "fundamentals_pct": 87,
-        "fundamentals_common_weight_pct": 86.9,
+        "fundamentals_common_weight_pct": 87.0,
         "fundamentals_common_cohort_pct": 100.0,
         "fundamentals_ready": true,
-        "entry_history_snapshot_count": 32,
+        "entry_history_snapshot_count": 33,
         "entry_history_snapshot_minimum": 64
       },
       "quadrant": {
@@ -140,92 +140,92 @@
         "label": "CANDIDATE DISLOCATION: elevated stress, resilient consensus revisions",
         "transition": "held"
       },
-      "verdict": "Panic 79 / Consensus Earnings Health 76. Candidate dislocation for valuation and risk review, not an automatic deployment signal.",
+      "verdict": "Panic 73 / Consensus Earnings Health 76. Candidate dislocation for valuation and risk review, not an automatic deployment signal.",
       "analyst_eps": {
-        "analyst_eps_target_weight_pct": 86.9,
-        "analyst_eps_revision_30d_coverage_pct": 86.9,
-        "analyst_eps_revision_60d_coverage_pct": 86.9,
-        "analyst_eps_revision_90d_coverage_pct": 86.9,
-        "analyst_eps_common_coverage_pct": 86.9,
+        "analyst_eps_target_weight_pct": 87.0,
+        "analyst_eps_revision_30d_coverage_pct": 87.0,
+        "analyst_eps_revision_60d_coverage_pct": 87.0,
+        "analyst_eps_revision_90d_coverage_pct": 87.0,
+        "analyst_eps_common_coverage_pct": 87.0,
         "analyst_eps_common_cohort_pct": 100.0,
         "n_analyst_trends": 30,
-        "analyst_eps_effective_name_count": 13.1,
-        "analyst_eps_owned_30d_coverage_pct": 72.7,
-        "analyst_eps_owned_60d_coverage_pct": 70.4,
-        "analyst_eps_owned_90d_coverage_pct": 0.0,
-        "analyst_eps_owned_common_coverage_pct": 0.0,
-        "analyst_eps_revision_30d_pct": 0.821,
-        "analyst_eps_revision_60d_pct": 4.003,
-        "analyst_eps_revision_90d_pct": 5.866,
-        "analyst_eps_up_breadth_30d_pct": 63.3,
-        "analyst_eps_neutral_breadth_30d_pct": 6.7,
-        "analyst_eps_down_breadth_30d_pct": 30.0,
-        "analyst_eps_name_breadth_30d_pct": 66.7,
-        "analyst_eps_cap_weighted_breadth_30d_pct": 60.8,
+        "analyst_eps_effective_name_count": 13.3,
+        "analyst_eps_owned_30d_coverage_pct": 73.9,
+        "analyst_eps_owned_60d_coverage_pct": 73.4,
+        "analyst_eps_owned_90d_coverage_pct": 70.4,
+        "analyst_eps_owned_common_coverage_pct": 70.4,
+        "analyst_eps_revision_30d_pct": 0.906,
+        "analyst_eps_revision_60d_pct": 3.88,
+        "analyst_eps_revision_90d_pct": 4.806,
+        "analyst_eps_up_breadth_30d_pct": 66.7,
+        "analyst_eps_neutral_breadth_30d_pct": 10.0,
+        "analyst_eps_down_breadth_30d_pct": 23.3,
+        "analyst_eps_name_breadth_30d_pct": 71.7,
+        "analyst_eps_cap_weighted_breadth_30d_pct": 70.8,
         "analyst_eps_sector_coverage_pct": 100.0,
-        "analyst_eps_sector_breadth_30d_pct": 78.9,
-        "analyst_eps_revision_breadth_30d_pct": 72.8,
-        "analyst_eps_revision_7d_pct": 0.112
+        "analyst_eps_sector_breadth_30d_pct": 82.9,
+        "analyst_eps_revision_breadth_30d_pct": 77.3,
+        "analyst_eps_revision_7d_pct": 0.095
       },
       "components": {
         "panic": {
-          "vxn_ratio": 90.5,
-          "vxn_level": 91.4,
-          "credit_velocity": 98.6,
-          "breadth": 77.0,
-          "put_call": 40.7
+          "vxn_ratio": 91.6,
+          "vxn_level": 73.6,
+          "credit_velocity": 91.9,
+          "breadth": 77.4,
+          "put_call": 31.5
         },
         "fundamentals": {
-          "revision_score": 77.8,
-          "revision_breadth": 72.8
+          "revision_score": 75.8,
+          "revision_breadth": 77.3
         },
         "entry": {
-          "forward_pe": 17.96,
-          "equity_risk_premium_pts": 0.72,
-          "trailing_pe": 23.92
+          "forward_pe": 18.52,
+          "equity_risk_premium_pts": 0.47,
+          "trailing_pe": 24.66
         }
       },
       "data_quality": {
         "constituent_hash": "df73e1d0540a0c4da528d34ab55a63039ed27435db692af92512698d349e7e67",
         "constituent_count": 101,
         "market_cap_proxy_count": 101,
-        "constituent_price_count": 100,
-        "constituent_price_coverage_pct": 99.0,
+        "constituent_price_count": 101,
+        "constituent_price_coverage_pct": 100.0,
         "eps_source": "yfinance_market_cap_proxy_ranked_df73e1d0540a",
-        "eps_observation_date": "2026-11-27",
-        "eps_revision_basis": "vendor",
+        "eps_observation_date": "2026-12-01",
+        "eps_revision_basis": "mixed",
         "panic_components": {
           "vxn_ratio": {
             "source": "Yahoo Finance adjusted close (^VXN / ^VIX)",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 15.0
           },
           "vxn_level": {
             "source": "Yahoo Finance adjusted close (^VXN)",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 15.0
           },
           "credit_velocity": {
             "source": "FRED BAMLH0A0HYM2",
-            "observation_date": "2026-11-26",
+            "observation_date": "2026-11-30",
             "stale_business_days": 1,
             "fresh": true,
             "weight_pct": 25.0
           },
           "breadth": {
             "source": "Yahoo Finance constituent adjusted closes",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 25.0
           },
           "put_call": {
             "source": "Cboe Equity Put/Call Ratio",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 20.0
@@ -234,26 +234,26 @@
       }
     },
     "mag7": {
-      "panic": 80.1,
-      "fundamentals": 59.3,
-      "fundamental_discrepancy": 39.4,
+      "panic": 61.7,
+      "fundamentals": 63.3,
+      "fundamental_discrepancy": 25.0,
       "coverage": {
         "panic_pct": 100.0,
         "panic_ready": true,
-        "panic_asof": "2026-11-27",
+        "panic_asof": "2026-12-01",
         "fundamentals_pct": 100,
         "fundamentals_common_weight_pct": 100.0,
         "fundamentals_common_cohort_pct": 100.0,
         "fundamentals_ready": true,
-        "entry_history_snapshot_count": 83,
+        "entry_history_snapshot_count": 84,
         "entry_history_snapshot_minimum": 64
       },
       "quadrant": {
-        "code": "golden",
-        "label": "CANDIDATE DISLOCATION: elevated stress, resilient consensus revisions",
-        "transition": "held"
+        "code": "normal",
+        "label": "NORMAL: lower stress, resilient consensus revisions",
+        "transition": "exited"
       },
-      "verdict": "Panic 80 / Consensus Earnings Health 59. Candidate dislocation for valuation and risk review, not an automatic deployment signal.",
+      "verdict": "Panic 62 / Consensus Earnings Health 63. Sentiment offers no edge; decisions belong to stock selection.",
       "analyst_eps": {
         "analyst_eps_target_weight_pct": 100.0,
         "analyst_eps_revision_30d_coverage_pct": 100.0,
@@ -265,37 +265,37 @@
         "analyst_eps_effective_name_count": 7.0,
         "analyst_eps_owned_30d_coverage_pct": 85.7,
         "analyst_eps_owned_60d_coverage_pct": 85.7,
-        "analyst_eps_owned_90d_coverage_pct": 0.0,
-        "analyst_eps_owned_common_coverage_pct": 0.0,
-        "analyst_eps_revision_30d_pct": 0.454,
-        "analyst_eps_revision_60d_pct": 0.868,
-        "analyst_eps_revision_90d_pct": 2.939,
-        "analyst_eps_up_breadth_30d_pct": 57.1,
+        "analyst_eps_owned_90d_coverage_pct": 85.7,
+        "analyst_eps_owned_common_coverage_pct": 85.7,
+        "analyst_eps_revision_30d_pct": 0.467,
+        "analyst_eps_revision_60d_pct": 0.877,
+        "analyst_eps_revision_90d_pct": 1.476,
+        "analyst_eps_up_breadth_30d_pct": 71.4,
         "analyst_eps_neutral_breadth_30d_pct": 0.0,
-        "analyst_eps_down_breadth_30d_pct": 42.9,
-        "analyst_eps_name_breadth_30d_pct": 57.1,
-        "analyst_eps_cap_weighted_breadth_30d_pct": 57.1,
+        "analyst_eps_down_breadth_30d_pct": 28.6,
+        "analyst_eps_name_breadth_30d_pct": 71.4,
+        "analyst_eps_cap_weighted_breadth_30d_pct": 71.4,
         "analyst_eps_sector_coverage_pct": 100.0,
-        "analyst_eps_revision_breadth_30d_pct": 57.1,
-        "analyst_eps_revision_7d_pct": -0.069
+        "analyst_eps_revision_breadth_30d_pct": 71.4,
+        "analyst_eps_revision_7d_pct": 0.0
       },
       "components": {
         "panic": {
-          "vxn_ratio": 90.5,
-          "vxn_level": 91.4,
-          "credit_velocity": 98.6,
-          "pairwise_corr": 80.2,
-          "put_call": 40.7
+          "vxn_ratio": 91.6,
+          "vxn_level": 73.6,
+          "credit_velocity": 91.9,
+          "pairwise_corr": 30.6,
+          "put_call": 31.5
         },
         "fundamentals": {
-          "revision_score": 60.8,
-          "revision_breadth": 57.1
+          "revision_score": 57.9,
+          "revision_breadth": 71.4
         },
         "entry": {
-          "forward_pe": 20.03,
-          "equity_risk_premium_pts": 0.14,
-          "trailing_pe": 23.73,
-          "divergence_pts": 18.04
+          "forward_pe": 20.58,
+          "equity_risk_premium_pts": -0.07,
+          "trailing_pe": 24.52,
+          "divergence_pts": 14.06
         }
       },
       "data_quality": {
@@ -305,40 +305,40 @@
         "constituent_price_count": 7,
         "constituent_price_coverage_pct": 100.0,
         "eps_source": "yfinance_market_cap_proxy_ranked_b4d410edf0e5",
-        "eps_observation_date": "2026-11-27",
-        "eps_revision_basis": "vendor",
+        "eps_observation_date": "2026-12-01",
+        "eps_revision_basis": "mixed",
         "panic_components": {
           "vxn_ratio": {
             "source": "Yahoo Finance adjusted close (^VXN / ^VIX)",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 15.0
           },
           "vxn_level": {
             "source": "Yahoo Finance adjusted close (^VXN)",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 15.0
           },
           "credit_velocity": {
             "source": "FRED BAMLH0A0HYM2",
-            "observation_date": "2026-11-26",
+            "observation_date": "2026-11-30",
             "stale_business_days": 1,
             "fresh": true,
             "weight_pct": 25.0
           },
           "pairwise_corr": {
             "source": "Yahoo Finance Magnificent Seven downside-return correlations",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 25.0
           },
           "put_call": {
             "source": "Cboe Equity Put/Call Ratio",
-            "observation_date": "2026-11-27",
+            "observation_date": "2026-12-01",
             "stale_business_days": 0,
             "fresh": true,
             "weight_pct": 20.0
