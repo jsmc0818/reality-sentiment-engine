@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-04T19:17:43+00:00",
+  "generated_at_utc": "2026-12-05T18:51:39+00:00",
   "entry_rule": "first close after a Candidate Dislocation state begins",
   "horizons_sessions": [
     21,
@@ -171,7 +171,7 @@
               "signal_fundamentals": 67.2,
               "state_exit_date": "2026-10-27",
               "entry_date": "2026-10-23",
-              "entry_price": 387.7632,
+              "entry_price": 389.4108,
               "max_drawdown_to_date_pct": -14.47,
               "return_1m_pct": -5.14,
               "excess_vs_sp500_1m_pct": -0.07,
@@ -183,7 +183,7 @@
               "signal_fundamentals": 73.0,
               "state_exit_date": "2026-11-04",
               "entry_date": "2026-11-03",
-              "entry_price": 379.5849,
+              "entry_price": 381.1978,
               "max_drawdown_to_date_pct": -13.1,
               "return_1m_pct": -2.37,
               "excess_vs_sp500_1m_pct": -0.22,
@@ -195,7 +195,7 @@
               "signal_fundamentals": 72.3,
               "state_exit_date": "2026-11-06",
               "entry_date": "2026-11-06",
-              "entry_price": 373.3721,
+              "entry_price": 374.9586,
               "max_drawdown_to_date_pct": -11.59,
               "status": "maturing"
             },
@@ -205,7 +205,7 @@
               "signal_fundamentals": 71.4,
               "state_exit_date": "2026-11-11",
               "entry_date": "2026-11-11",
-              "entry_price": 380.2686,
+              "entry_price": 381.8844,
               "max_drawdown_to_date_pct": -11.24,
               "status": "maturing"
             },
@@ -215,8 +215,8 @@
               "signal_fundamentals": 56.4,
               "state_exit_date": "2026-12-01",
               "entry_date": "2026-11-24",
-              "entry_price": 363.8819,
-              "max_drawdown_to_date_pct": -1.99,
+              "entry_price": 365.4281,
+              "max_drawdown_to_date_pct": -4.68,
               "status": "maturing"
             }
           ]
