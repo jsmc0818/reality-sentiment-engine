@@ -50,6 +50,8 @@ class StockEvidenceTests(unittest.TestCase):
         ]}}
 
         filled = stocks.quarterly_income(ticker, "2026-12-11T11:48:00+00:00")
+        params = ticker._data.get_raw_json.call_args.kwargs["params"]
+        self.assertEqual(params["period2"], int(pd.Timestamp("2026-10-01", tz="UTC").timestamp()))
         self.assertEqual(filled.columns.tolist(), dates.tolist())
         self.assertEqual(filled.loc["Total Revenue"].iloc[:2].tolist(), [64601, 60801])
         self.assertTrue(filled.loc["Total Revenue"].iloc[2:].isna().all())
