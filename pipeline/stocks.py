@@ -19,6 +19,7 @@ import yfinance as yf
 
 import config
 from pipeline import fetchers as F
+from pipeline import sec_financials
 
 CATALOG = {
     "MSFT": {"name": "Microsoft", "sector": "Cloud & software", "ir": "https://www.microsoft.com/en-us/Investor/",
@@ -120,28 +121,6 @@ def quarterly_income(ticker, collected):
     income = income.copy()
     income.loc[label] = filled
     return income
-
-
-def backfill_amazon_june_2026(income, cashflow, collected):
-    """Fill the known gap in Amazon's quarterly statements from its filed 10-Q."""
-    quarter = pd.Timestamp("2026-06-30")
-    filed_at = pd.Timestamp("2026-07-30T22:11:13Z")
-    if (income.empty or not income.columns.min() <= quarter <= income.columns.max()
-            or pd.to_datetime(collected, utc=True) < filed_at):
-        return income, cashflow
-
-    # Three months ended June 30, 2026, USD. Capex is gross PP&E purchases.
-    # https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm
-    filed_income = pd.DataFrame({quarter: {
-        "Total Revenue": 200_606_000_000,
-        "Operating Income": 27_461_000_000,
-    }})
-    filed_cashflow = pd.DataFrame({quarter: {
-        "Operating Cash Flow": 45_387_000_000,
-        "Capital Expenditure": -54_208_000_000,
-        "Stock Based Compensation": 6_038_000_000,
-    }})
-    return income.combine_first(filed_income), cashflow.combine_first(filed_cashflow)
 
 
 def financials(income, cashflow, balance):
@@ -247,9 +226,15 @@ def fetch_stock(symbol, benchmark, cutoff, collected):
         result["market"]["market_cap"] = market_cap / quote * result["market"]["price"]
         stage = "financial statements"
         income, cashflow = quarterly_income(ticker, collected), ticker.quarterly_cashflow
-        if symbol == "AMZN":
-            income, cashflow = backfill_amazon_june_2026(income, cashflow, collected)
-        result["financials"] = financials(income, cashflow, ticker.quarterly_balance_sheet)
+        balance = ticker.quarterly_balance_sheet
+        filed_income, filed_cashflow = sec_financials.backfill_statements(symbol, income, cashflow, collected)
+        try:
+            result["financials"] = financials(filed_income, filed_cashflow, balance)
+        except ValueError:
+            if filed_income is income and filed_cashflow is cashflow:
+                raise
+            result["financials"] = financials(income, cashflow, balance)
+            log.warning("%s kept Yahoo financials after an incomplete SEC backfill", symbol)
         stage = "analyst estimates"
         trend = F._ticker_eps_trend(symbol)
         if trend.get("analyst_target_end_date") and trend.get("analyst_eps_current") is not None:

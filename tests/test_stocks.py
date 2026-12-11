@@ -86,7 +86,16 @@ class StockEvidenceTests(unittest.TestCase):
                       info={"currency": "USD", "financialCurrency": "USD",
                             "marketCap": 2_000_000_000_000, "regularMarketPrice": 200})
         ticker.history.return_value = pd.DataFrame(index=dates)
+        june = {"start": "2026-04-01", "end": "2026-06-30", "filed": "2026-07-31",
+                "form": "10-Q", "accn": "0001018724-26-000026"}
+        tags = {"RevenueFromContractWithCustomerExcludingAssessedTax": 200_606_000_000,
+                "OperatingIncomeLoss": 27_461_000_000,
+                "NetCashProvidedByUsedInOperatingActivities": 45_387_000_000,
+                "PaymentsToAcquireProductiveAssets": 54_208_000_000,
+                "ShareBasedCompensation": 6_038_000_000}
+        facts = {tag: {"units": {"USD": [{**june, "val": value}]}} for tag, value in tags.items()}
         with patch.object(stocks.yf, "Ticker", return_value=ticker), \
+                patch.object(stocks.sec_financials, "company_facts", return_value=facts), \
                 patch.object(stocks, "market_evidence", return_value={"price": 200}), \
                 patch.object(stocks.F, "_ticker_eps_trend", return_value={}):
             result = stocks.fetch_stock("AMZN", pd.Series(dtype=float), pd.Timestamp("2026-12-11"),
@@ -99,21 +108,6 @@ class StockEvidenceTests(unittest.TestCase):
             "cfo": 45_387_000_000, "capex": 54_208_000_000,
         })
         self.assertEqual(financials["sbc"], 19_873_000_000)
-
-    def test_amazon_filing_only_fills_missing_cells_after_filing(self):
-        quarter = pd.Timestamp("2026-06-30")
-        income = pd.DataFrame({quarter: {"Total Revenue": 201_000_000_000}})
-        cashflow = pd.DataFrame({quarter: {"Operating Cash Flow": 46_000_000_000}})
-        with_income, with_cashflow = stocks.backfill_amazon_june_2026(
-            income, cashflow, "2026-12-11T23:00:00+00:00")
-        self.assertEqual(with_income.at["Total Revenue", quarter], 201_000_000_000)
-        self.assertEqual(with_income.at["Operating Income", quarter], 27_461_000_000)
-        self.assertEqual(with_cashflow.at["Operating Cash Flow", quarter], 46_000_000_000)
-        self.assertEqual(with_cashflow.at["Capital Expenditure", quarter], -54_208_000_000)
-
-        before = stocks.backfill_amazon_june_2026(income, cashflow, "2026-07-30T22:11:12Z")
-        self.assertIs(before[0], income)
-        self.assertIs(before[1], cashflow)
 
     def test_incomplete_cash_flow_quarter_cannot_be_filled_with_zero(self):
         s = next(s for s in self.payload["stocks"] if s["financials"])["financials"]

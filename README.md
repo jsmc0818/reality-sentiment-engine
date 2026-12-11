@@ -87,8 +87,13 @@ can remain inspectable after classification is withheld.
 ## Data and publication
 
 Yahoo Finance supplies closing prices, financial statements and fiscal-targeted
-EPS observations. Amazon's [June 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm)
-fills the gaps in that quarter's income and cash-flow statements.
+EPS observations. [SEC EDGAR Company Facts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces)
+fills missing quarterly income and cash-flow evidence from 10-Q and 10-K
+filings. The collector uses reported quarterly amounts or subtracts comparable
+year-to-date amounts from the same fiscal year. Set the GitHub Actions secret
+`SEC_CONTACT_EMAIL` to a monitored contact for SEC requests. Local runs can use
+the environment variable of the same name.
+
 `pipeline/stocks.py` publishes allowlisted fields only, validates aligned quarters,
 and preserves dated observations in `data/stock_observations/`.
 Provider collection time is not a claim that every estimate was updated that day.
