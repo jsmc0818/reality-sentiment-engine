@@ -9,6 +9,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 import json
+import logging
 import math
 from pathlib import Path
 
@@ -58,6 +59,7 @@ CATALOG = {
 }
 ROOT = Path(config.DATA_DIR)
 VERSION = "expectations-v1"
+log = logging.getLogger(__name__)
 
 
 def number(value):
@@ -73,6 +75,48 @@ def row(frame, key, cols):
         return None
     values = [number(frame.at[key, col]) for col in cols]
     return values if all(v is not None for v in values) else None
+
+
+def quarterly_income(ticker, collected):
+    """Fill missing Total Revenue from Yahoo's quarterly series for the same metric."""
+    income = ticker.quarterly_income_stmt
+    if income.empty:
+        return income
+    label = "Total Revenue"
+    revenue = income.loc[label] if label in income.index else pd.Series(index=income.columns, dtype=float)
+    if revenue.notna().all():
+        return income
+
+    # Yahoo stopped populating quarterlyTotalRevenue. See yfinance issue #3095.
+    metric = "EQ2CG_3M"
+    symbol = ticker.ticker
+    url = f"https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{symbol}"
+    start = pd.to_datetime(income.columns.min(), utc=True) - pd.Timedelta(days=1)
+    params = {"symbol": symbol, "type": metric, "period1": int(start.timestamp()),
+              "period2": int(pd.Timestamp(collected).timestamp())}
+
+    fallback = {}
+    try:
+        series = ticker._data.get_raw_json(url, params=params, timeout=15)["timeseries"]["result"]
+        for group in series:
+            if group.get("meta", {}).get("symbol") != [symbol]:
+                continue
+            for point in group.get(metric, ()):
+                if point.get("periodType") != "3M" or point.get("currencyCode") != "USD":
+                    continue
+                raw = (point.get("reportedValue") or point.get("restatedValue") or {}).get("raw")
+                value = None if isinstance(raw, bool) else number(raw)
+                if value is not None and value > 0:
+                    fallback[point.get("asOfDate")] = value
+    except Exception as error:
+        log.warning("%s Yahoo Total Revenue request failed: %s", symbol, type(error).__name__)
+        return income
+
+    dates = income.columns.strftime("%Y-%m-%d")
+    filled = revenue.fillna(pd.Series(dates.map(fallback), index=income.columns, dtype=float))
+    income = income.copy()
+    income.loc[label] = filled
+    return income
 
 
 def financials(income, cashflow, balance):
@@ -160,12 +204,14 @@ def fetch_stock(symbol, benchmark, cutoff, collected):
     result = {"symbol": symbol, **CATALOG[symbol], "collected_at": collected,
               "status": "unavailable", "market": None, "financials": None, "estimates": None,
               "previous_observation": None}
+    stage = "market history"
     try:
         ticker = yf.Ticker(symbol)
         history = ticker.history(period="2y", auto_adjust=False)
         history.index = history.index.tz_localize(None).normalize()
         history = history.loc[:cutoff]
         result["market"] = market_evidence(history, benchmark)
+        stage = "quote metadata"
         info = ticker.info
         if info.get("currency") != "USD" or info.get("financialCurrency") != "USD":
             raise ValueError("USD market and financial statements required")
@@ -174,8 +220,10 @@ def fetch_stock(symbol, benchmark, cutoff, collected):
             raise ValueError("aggregate equity capitalization unavailable")
         # Aggregate issuer cap / provider quote handles Alphabet and Meta's share classes.
         result["market"]["market_cap"] = market_cap / quote * result["market"]["price"]
-        result["financials"] = financials(ticker.quarterly_income_stmt,
+        stage = "financial statements"
+        result["financials"] = financials(quarterly_income(ticker, collected),
                                          ticker.quarterly_cashflow, ticker.quarterly_balance_sheet)
+        stage = "analyst estimates"
         trend = F._ticker_eps_trend(symbol)
         if trend.get("analyst_target_end_date") and trend.get("analyst_eps_current") is not None:
             result["estimates"] = {"target_end": trend["analyst_target_end_date"],
@@ -184,8 +232,8 @@ def fetch_stock(symbol, benchmark, cutoff, collected):
                 "revision_60d_pct": trend.get("analyst_eps_revision_60d_pct"),
                 "revision_90d_pct": trend.get("analyst_eps_revision_90d_pct")}
         result["status"] = "available"
-    except Exception:
-        # No credentials, arbitrary upstream messages, or scraped prose in public files.
+    except Exception as error:
+        log.warning("%s %s failed: %s", symbol, stage, type(error).__name__)
         result["status"] = "limited" if result["market"] else "unavailable"
     return result
 
