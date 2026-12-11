@@ -92,8 +92,11 @@ def quarterly_income(ticker, collected):
     symbol = ticker.ticker
     url = f"https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{symbol}"
     start = pd.to_datetime(income.columns.min(), utc=True) - pd.Timedelta(days=1)
+    # Keep Yahoo's five-quarter revenue limit aligned with the statement dates.
+    statement_end = pd.to_datetime(income.columns.max(), utc=True) + pd.Timedelta(days=1)
+    end = min(statement_end, pd.to_datetime(collected, utc=True))
     params = {"symbol": symbol, "type": metric, "period1": int(start.timestamp()),
-              "period2": int(pd.Timestamp(collected).timestamp())}
+              "period2": int(end.timestamp())}
 
     fallback = {}
     try:
