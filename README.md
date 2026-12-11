@@ -87,8 +87,10 @@ can remain inspectable after classification is withheld.
 ## Data and publication
 
 Yahoo Finance supplies closing prices, financial statements and fiscal-targeted
-EPS observations. `pipeline/stocks.py` publishes allowlisted fields only, validates
-aligned quarters, and preserves dated observations in `data/stock_observations/`.
+EPS observations. Amazon's [June 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm)
+fills the gaps in that quarter's income and cash-flow statements.
+`pipeline/stocks.py` publishes allowlisted fields only, validates aligned quarters,
+and preserves dated observations in `data/stock_observations/`.
 Provider collection time is not a claim that every estimate was updated that day.
 Company concerns and counterarguments are standing research questions, not a
 news feed or causal explanations of daily returns.

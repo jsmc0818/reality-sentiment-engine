@@ -64,6 +64,55 @@ class StockEvidenceTests(unittest.TestCase):
         self.assertIs(stocks.quarterly_income(ticker, "2026-12-11T11:48:00+00:00"), filled)
         ticker._data.get_raw_json.assert_not_called()
 
+    def test_amazon_uses_filed_june_2026_quarter_in_stock_collection(self):
+        dates = pd.to_datetime(["2026-09-30", "2026-03-31", "2025-12-31"])
+        income = pd.DataFrame({
+            "Total Revenue": [201_944, 181_519, 213_386],
+            "Operating Income": [28_076, 23_852, 24_977],
+        }, index=dates).T * 1_000_000
+        cashflow = pd.DataFrame({
+            "Operating Cash Flow": [42_422, 26_032, 54_459],
+            "Capital Expenditure": [-77_259, -44_203, -39_522],
+            "Stock Based Compensation": [5_406, 4_032, 4_397],
+        }, index=dates).T * 1_000_000
+        balance = pd.DataFrame({dates[0]: {
+            "Cash Cash Equivalents And Short Term Investments": 114_226_000_000,
+            "Total Debt": 271_949_000_000,
+        }})
+        ticker = Mock(ticker="AMZN", quarterly_income_stmt=income,
+                      quarterly_cashflow=cashflow, quarterly_balance_sheet=balance,
+                      info={"currency": "USD", "financialCurrency": "USD",
+                            "marketCap": 2_000_000_000_000, "regularMarketPrice": 200})
+        ticker.history.return_value = pd.DataFrame(index=dates)
+        with patch.object(stocks.yf, "Ticker", return_value=ticker), \
+                patch.object(stocks, "market_evidence", return_value={"price": 200}), \
+                patch.object(stocks.F, "_ticker_eps_trend", return_value={}):
+            result = stocks.fetch_stock("AMZN", pd.Series(dtype=float), pd.Timestamp("2026-12-11"),
+                                        "2026-12-11T23:00:00+00:00")
+
+        self.assertEqual(result["status"], "available")
+        financials = result["financials"]
+        self.assertEqual(financials["quarters"][1], {
+            "end": "2026-06-30", "revenue": 200_606_000_000, "operating_income": 27_461_000_000,
+            "cfo": 45_387_000_000, "capex": 54_208_000_000,
+        })
+        self.assertEqual(financials["sbc"], 19_873_000_000)
+
+    def test_amazon_filing_only_fills_missing_cells_after_filing(self):
+        quarter = pd.Timestamp("2026-06-30")
+        income = pd.DataFrame({quarter: {"Total Revenue": 201_000_000_000}})
+        cashflow = pd.DataFrame({quarter: {"Operating Cash Flow": 46_000_000_000}})
+        with_income, with_cashflow = stocks.backfill_amazon_june_2026(
+            income, cashflow, "2026-12-11T23:00:00+00:00")
+        self.assertEqual(with_income.at["Total Revenue", quarter], 201_000_000_000)
+        self.assertEqual(with_income.at["Operating Income", quarter], 27_461_000_000)
+        self.assertEqual(with_cashflow.at["Operating Cash Flow", quarter], 46_000_000_000)
+        self.assertEqual(with_cashflow.at["Capital Expenditure", quarter], -54_208_000_000)
+
+        before = stocks.backfill_amazon_june_2026(income, cashflow, "2026-07-30T22:11:12Z")
+        self.assertIs(before[0], income)
+        self.assertIs(before[1], cashflow)
+
     def test_incomplete_cash_flow_quarter_cannot_be_filled_with_zero(self):
         s = next(s for s in self.payload["stocks"] if s["financials"])["financials"]
         dates = pd.to_datetime([q["end"] for q in s["quarters"]])
