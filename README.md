@@ -88,9 +88,14 @@ can remain inspectable after classification is withheld.
 
 Yahoo Finance supplies closing prices, financial statements and fiscal-targeted
 EPS observations. [SEC EDGAR Company Facts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces)
-fills missing quarterly income and cash-flow evidence from 10-Q and 10-K
-filings. The collector uses reported quarterly amounts or subtracts comparable
-year-to-date amounts from the same fiscal year. Set the GitHub Actions secret
+fills quarterly income, cash-flow, and balance-sheet gaps from 10-Q and 10-K
+filings. The collector uses reported quarters or subtracts comparable year-to-date
+amounts from the same fiscal year. For SEC balance sheets, cash includes current
+marketable investments. Debt includes borrowings and separately disclosed
+finance and operating leases. The SEC inputs come from the same filing and
+fiscal date.
+
+Set the GitHub Actions secret
 `SEC_CONTACT_EMAIL` to a monitored contact for SEC requests. Local runs can use
 the environment variable of the same name.
 
