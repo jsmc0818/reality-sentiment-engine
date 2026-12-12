@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-11T03:41:07+00:00",
+  "generated_at_utc": "2026-12-12T03:32:07+00:00",
   "methodology_start": "2026-09-02",
   "scopes": {
     "sp500": [
@@ -363,6 +363,12 @@
         "panic": 64.6,
         "fundamentals": 59.0,
         "fundamental_discrepancy": 23.6
+      },
+      {
+        "date": "2026-12-11",
+        "panic": 62.8,
+        "fundamentals": 56.9,
+        "fundamental_discrepancy": 19.7
       }
     ],
     "ndx100": [
@@ -725,6 +731,12 @@
         "panic": 59.6,
         "fundamentals": 72.9,
         "fundamental_discrepancy": 32.5
+      },
+      {
+        "date": "2026-12-11",
+        "panic": 62.4,
+        "fundamentals": 72.0,
+        "fundamental_discrepancy": 34.4
       }
     ],
     "mag7": [
@@ -1087,6 +1099,12 @@
         "panic": 58.0,
         "fundamentals": 60.6,
         "fundamental_discrepancy": 18.6
+      },
+      {
+        "date": "2026-12-11",
+        "panic": 60.9,
+        "fundamentals": 56.8,
+        "fundamental_discrepancy": 17.7
       }
     ]
   }

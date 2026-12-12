@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-11T03:41:07+00:00",
+  "generated_at_utc": "2026-12-12T03:32:07+00:00",
   "entry_rule": "first close after a Candidate Dislocation state begins",
   "horizons_sessions": [
     21,
@@ -152,6 +152,8 @@
               "entry_date": "2026-11-11",
               "entry_price": 28374.25,
               "max_drawdown_to_date_pct": -11.79,
+              "return_1m_pct": -7.27,
+              "excess_vs_sp500_1m_pct": -0.0,
               "status": "maturing"
             },
             {
@@ -175,7 +177,7 @@
               "signal_fundamentals": 67.2,
               "state_exit_date": "2026-10-27",
               "entry_date": "2026-10-23",
-              "entry_price": 380.5514,
+              "entry_price": 380.6347,
               "max_drawdown_to_date_pct": -14.47,
               "return_1m_pct": -5.14,
               "excess_vs_sp500_1m_pct": -0.07,
@@ -187,7 +189,7 @@
               "signal_fundamentals": 73.0,
               "state_exit_date": "2026-11-04",
               "entry_date": "2026-11-03",
-              "entry_price": 372.5253,
+              "entry_price": 372.6068,
               "max_drawdown_to_date_pct": -13.1,
               "return_1m_pct": -2.37,
               "excess_vs_sp500_1m_pct": -0.22,
@@ -199,7 +201,7 @@
               "signal_fundamentals": 72.3,
               "state_exit_date": "2026-11-06",
               "entry_date": "2026-11-06",
-              "entry_price": 366.428,
+              "entry_price": 366.5082,
               "max_drawdown_to_date_pct": -11.59,
               "return_1m_pct": -3.79,
               "excess_vs_sp500_1m_pct": -2.17,
@@ -211,8 +213,10 @@
               "signal_fundamentals": 71.4,
               "state_exit_date": "2026-11-11",
               "entry_date": "2026-11-11",
-              "entry_price": 373.1962,
+              "entry_price": 373.2779,
               "max_drawdown_to_date_pct": -11.24,
+              "return_1m_pct": -8.55,
+              "excess_vs_sp500_1m_pct": -1.29,
               "status": "maturing"
             },
             {
@@ -221,7 +225,7 @@
               "signal_fundamentals": 56.4,
               "state_exit_date": "2026-12-01",
               "entry_date": "2026-11-24",
-              "entry_price": 357.1143,
+              "entry_price": 357.1924,
               "max_drawdown_to_date_pct": -8.87,
               "status": "maturing"
             }
