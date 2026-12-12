@@ -3,8 +3,8 @@
 This section supersedes the legacy dashboard restrictions below where they conflict.
 
 The intentionally public site consists of `index.html`, `about.html`, `styles.css`,
-`app.js`, `model.js`, `assets/favicon.svg`, and the fixed JSON publications
-`data/scores.json`, `data/timeline.json`, `data/stocks.json`. The About page may
+`app.js`, `model.js`, `inference.js`, `assets/favicon.svg`, and the fixed JSON publications
+`data/scores.json`, `data/timeline.json`, `data/stocks.json`, and `data/ai_inference_cycle.json`. The About page may
 contain the user-authorized author name and project story. Market-data records
 never contain creator profiles, credentials, arbitrary upstream bodies or errors.
 
@@ -25,6 +25,14 @@ Dated financial observations remain inspectable. No old dataset is relabeled as
 new, and no historical stock verdict is backfilled. Stock observations are
 archived prospectively in the repository; the website does not serve the archive
 as a general API.
+
+The AI Inference Cycle aligns the last adjusted closes for the seven stocks
+and SPY with Friday Token Price Index snapshots and Monday–Sunday UTC usage
+from OpenRouter public rankings. It publishes only dated aggregates and keeps
+the fixed 2026 paid study separate. The Tuesday `ai-inference-cycle` workflow
+uses `OPENROUTER_API_KEY` from repository Actions secrets to collect usage.
+The browser reads the public JSON file. Unavailable weeks stay blank and
+previously validated source observations retain their dates.
 
 Model assumptions are explicit, mechanically initialized and unreviewed. Scenario
 values, research categories and growth solutions are not financial forecasts,
