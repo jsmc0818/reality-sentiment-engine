@@ -150,8 +150,8 @@ def financials(income, cashflow, balance):
     if balance.empty:
         raise ValueError("balance sheet missing")
     bd = balance.columns[0]
-    cash = row(balance, "Cash Cash Equivalents And Short Term Investments", [bd])
-    debt = row(balance, "Total Debt", [bd])
+    cash = row(balance, sec_financials.CASH, [bd])
+    debt = row(balance, sec_financials.DEBT, [bd])
     if cash is None or debt is None or min(cash[0], debt[0]) < 0:
         raise ValueError("cash and debt required")
     total = sum(revenue)
@@ -226,15 +226,20 @@ def fetch_stock(symbol, benchmark, cutoff, collected):
         result["market"]["market_cap"] = market_cap / quote * result["market"]["price"]
         stage = "financial statements"
         income, cashflow = quarterly_income(ticker, collected), ticker.quarterly_cashflow
-        balance = ticker.quarterly_balance_sheet
-        filed_income, filed_cashflow = sec_financials.backfill_statements(symbol, income, cashflow, collected)
         try:
-            result["financials"] = financials(filed_income, filed_cashflow, balance)
+            balance = ticker.quarterly_balance_sheet
+        except Exception as error:
+            log.warning("%s Yahoo balance sheet failed: %s", symbol, type(error).__name__)
+            balance = pd.DataFrame()
+        filed_income, filed_cashflow, filed_balance = sec_financials.backfill_statements(
+            symbol, income, cashflow, balance, collected)
+        try:
+            result["financials"] = financials(filed_income, filed_cashflow, filed_balance)
         except ValueError:
             if filed_income is income and filed_cashflow is cashflow:
                 raise
-            result["financials"] = financials(income, cashflow, balance)
-            log.warning("%s kept Yahoo financials after an incomplete SEC backfill", symbol)
+            result["financials"] = financials(income, cashflow, filed_balance)
+            log.warning("%s kept Yahoo income and cash flow after an incomplete SEC backfill", symbol)
         stage = "analyst estimates"
         trend = F._ticker_eps_trend(symbol)
         if trend.get("analyst_target_end_date") and trend.get("analyst_eps_current") is not None:

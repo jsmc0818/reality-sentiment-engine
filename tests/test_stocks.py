@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import Mock, patch
+from unittest.mock import Mock, PropertyMock, patch
 
 import numpy as np
 import pandas as pd
@@ -77,12 +77,7 @@ class StockEvidenceTests(unittest.TestCase):
             "Capital Expenditure": [-77_259, -44_203, -39_522],
             "Stock Based Compensation": [5_406, 4_032, 4_397],
         }, index=dates).T * 1_000_000
-        balance = pd.DataFrame({dates[0]: {
-            "Cash Cash Equivalents And Short Term Investments": 114_226_000_000,
-            "Total Debt": 271_949_000_000,
-        }})
-        ticker = Mock(ticker="AMZN", quarterly_income_stmt=income,
-                      quarterly_cashflow=cashflow, quarterly_balance_sheet=balance,
+        ticker = Mock(ticker="AMZN", quarterly_income_stmt=income, quarterly_cashflow=cashflow,
                       info={"currency": "USD", "financialCurrency": "USD",
                             "marketCap": 2_000_000_000_000, "regularMarketPrice": 200})
         ticker.history.return_value = pd.DataFrame(index=dates)
@@ -94,7 +89,19 @@ class StockEvidenceTests(unittest.TestCase):
                 "PaymentsToAcquireProductiveAssets": 54_208_000_000,
                 "ShareBasedCompensation": 6_038_000_000}
         facts = {tag: {"units": {"USD": [{**june, "val": value}]}} for tag, value in tags.items()}
+        september = {"end": "2026-09-30", "filed": "2026-10-30",
+                     "form": "10-Q", "accn": "0001018724-26-000040"}
+        balance_tags = {
+            "Assets": 1_243_390, "LiabilitiesAndStockholdersEquity": 1_243_390,
+            "CashAndCashEquivalentsAtCarryingValue": 55_783, "MarketableSecuritiesCurrent": 58_443,
+            "LongTermDebtNoncurrent": 173_125, "LongTermDebtCurrent": 6_827, "ShortTermBorrowings": 380,
+            "OperatingLeaseLiability": 100_288, "FinanceLeaseLiability": 14_495,
+        }
+        facts.update({tag: {"units": {"USD": [{**september, "val": value * 1_000_000}]}}
+                      for tag, value in balance_tags.items()})
+        failed_balance = PropertyMock(side_effect=RuntimeError("balance fetch failed"))
         with patch.object(stocks.yf, "Ticker", return_value=ticker), \
+                patch.object(type(ticker), "quarterly_balance_sheet", failed_balance, create=True), \
                 patch.object(stocks.sec_financials, "company_facts", return_value=facts), \
                 patch.object(stocks, "market_evidence", return_value={"price": 200}), \
                 patch.object(stocks.F, "_ticker_eps_trend", return_value={}):
@@ -108,6 +115,9 @@ class StockEvidenceTests(unittest.TestCase):
             "cfo": 45_387_000_000, "capex": 54_208_000_000,
         })
         self.assertEqual(financials["sbc"], 19_873_000_000)
+        self.assertEqual(financials["balance_date"], "2026-09-30")
+        self.assertEqual(financials["cash"], 114_226_000_000)
+        self.assertEqual(financials["debt"], 295_115_000_000)
 
     def test_incomplete_cash_flow_quarter_cannot_be_filled_with_zero(self):
         s = next(s for s in self.payload["stocks"] if s["financials"])["financials"]
