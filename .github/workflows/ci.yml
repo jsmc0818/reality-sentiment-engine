@@ -25,5 +25,7 @@ jobs:
       - name: Validate website bindings
         run: |
           python -m pipeline.stocks --validate
+          python -m pipeline.inference_cycle --validate
+          node --check inference.js
           node app.js
           node tests/test_model.js

@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "rankings_as_of": null,
+  "weeks": [
+    {
+      "week_end": "2026-05-17",
+      "equity_date": "2026-05-15",
+      "adjusted_closes": {
+        "NVDA": 224.44741821,
+        "AAPL": 299.74356079,
+        "MSFT": 419.40689087,
+        "GOOGL": 395.98294067,
+        "AMZN": 264.14001465,
+        "META": 613.17730713,
+        "TSLA": 422.23999023,
+        "SPY": 735.44439697
+      },
+      "tpi": 1.9045,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.67940931,
+        "tokens_index": 100.0,
+        "spend_index": 100.0
+      }
+    },
+    {
+      "week_end": "2026-05-24",
+      "equity_date": "2026-05-22",
+      "adjusted_closes": {
+        "NVDA": 214.49610901,
+        "AAPL": 308.31964111,
+        "MSFT": 416.97802734,
+        "GOOGL": 382.20065308,
+        "AMZN": 266.32000732,
+        "META": 609.21411133,
+        "TSLA": 426.01000977,
+        "SPY": 741.8817749
+      },
+      "tpi": 2.084,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.6882599,
+        "tokens_index": 113.075278,
+        "spend_index": 114.548297
+      }
+    },
+    {
+      "week_end": "2026-05-31",
+      "equity_date": "2026-05-29",
+      "adjusted_closes": {
+        "NVDA": 210.32232666,
+        "AAPL": 311.55438232,
+        "MSFT": 448.52755737,
+        "GOOGL": 379.57595825,
+        "AMZN": 270.64001465,
+        "META": 631.42602539,
+        "TSLA": 435.79000854,
+        "SPY": 752.66711426
+      },
+      "tpi": 2.0909,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.70928896,
+        "tokens_index": 117.070634,
+        "spend_index": 122.219266
+      }
+    },
+    {
+      "week_end": "2026-06-07",
+      "equity_date": "2026-06-05",
+      "adjusted_closes": {
+        "NVDA": 204.5438385,
+        "AAPL": 306.8420105,
+        "MSFT": 415.08526611,
+        "GOOGL": 367.78970337,
+        "AMZN": 246.02999878,
+        "META": 591.98370361,
+        "TSLA": 391.0,
+        "SPY": 733.83251953
+      },
+      "tpi": 2.1685,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.60255578,
+        "tokens_index": 127.730476,
+        "spend_index": 113.281839
+      }
+    },
+    {
+      "week_end": "2026-06-14",
+      "equity_date": "2026-06-12",
+      "adjusted_closes": {
+        "NVDA": 204.63360596,
+        "AAPL": 290.65829468,
+        "MSFT": 389.25384521,
+        "GOOGL": 359.17184448,
+        "AMZN": 238.55000305,
+        "META": 566.00830078,
+        "TSLA": 406.42999268,
+        "SPY": 738.01135254
+      },
+      "tpi": 2.1685,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.6009309,
+        "tokens_index": 148.069449,
+        "spend_index": 130.96598
+      }
+    },
+    {
+      "week_end": "2026-06-21",
+      "equity_date": "2026-06-18",
+      "adjusted_closes": {
+        "NVDA": 210.11868286,
+        "AAPL": 297.52713013,
+        "MSFT": 377.95697021,
+        "GOOGL": 367.5100708,
+        "AMZN": 244.38999939,
+        "META": 576.76477051,
+        "TSLA": 400.48999023,
+        "SPY": 744.89025879
+      },
+      "tpi": 2.1685,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.57774121,
+        "tokens_index": 162.274702,
+        "spend_index": 137.991606
+      }
+    },
+    {
+      "week_end": "2026-06-28",
+      "equity_date": "2026-06-26",
+      "adjusted_closes": {
+        "NVDA": 192.00793457,
+        "AAPL": 283.32019043,
+        "MSFT": 371.55145264,
+        "GOOGL": 336.9133606,
+        "AMZN": 232.69000244,
+        "META": 549.81610107,
+        "TSLA": 379.70999146,
+        "SPY": 727.18426514
+      },
+      "tpi": 2.1685,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.61178927,
+        "tokens_index": 148.251721,
+        "spend_index": 133.49657
+      }
+    },
+    {
+      "week_end": "2026-07-05",
+      "equity_date": "2026-07-02",
+      "adjusted_closes": {
+        "NVDA": 194.30168152,
+        "AAPL": 308.12991333,
+        "MSFT": 389.00482178,
+        "GOOGL": 359.40155029,
+        "AMZN": 242.66999817,
+        "META": 582.44036865,
+        "TSLA": 393.45001221,
+        "SPY": 742.93518066
+      },
+      "tpi": 2.386,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.59046157,
+        "tokens_index": 161.839114,
+        "spend_index": 140.651263
+      }
+    },
+    {
+      "week_end": "2026-07-12",
+      "equity_date": "2026-07-10",
+      "adjusted_closes": {
+        "NVDA": 210.38795471,
+        "AAPL": 314.80911255,
+        "MSFT": 383.63531494,
+        "GOOGL": 356.67541504,
+        "AMZN": 245.33999634,
+        "META": 668.68231201,
+        "TSLA": 407.76000977,
+        "SPY": 753.07995605
+      },
+      "tpi": 2.4698,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.54734563,
+        "tokens_index": 168.712602,
+        "spend_index": 135.918221
+      }
+    },
+    {
+      "week_end": "2026-07-19",
+      "equity_date": "2026-07-17",
+      "adjusted_closes": {
+        "NVDA": 202.26005554,
+        "AAPL": 333.19921875,
+        "MSFT": 392.32214355,
+        "GOOGL": 346.28009033,
+        "AMZN": 247.22999573,
+        "META": 645.50061035,
+        "TSLA": 380.83999634,
+        "SPY": 741.4487915
+      },
+      "tpi": 2.623,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.56910072,
+        "tokens_index": 177.399094,
+        "spend_index": 148.596657
+      }
+    },
+    {
+      "week_end": "2026-07-26",
+      "equity_date": "2026-07-24",
+      "adjusted_closes": {
+        "NVDA": 206.27911377,
+        "AAPL": 332.48040771,
+        "MSFT": 380.2482605,
+        "GOOGL": 319.28829956,
+        "AMZN": 232.11000061,
+        "META": 594.72064209,
+        "TSLA": 313.02999878,
+        "SPY": 737.09960938
+      },
+      "tpi": 2.4405,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.53159915,
+        "tokens_index": 193.409173,
+        "spend_index": 151.33168
+      }
+    },
+    {
+      "week_end": "2026-08-02",
+      "equity_date": "2026-07-31",
+      "adjusted_closes": {
+        "NVDA": 200.2056427,
+        "AAPL": 308.40948486,
+        "MSFT": 462.95248413,
+        "GOOGL": 355.62689209,
+        "AMZN": 271.57998657,
+        "META": 556.27099609,
+        "TSLA": 311.20999146,
+        "SPY": 745.17962646
+      },
+      "tpi": 2.2366,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.47546916,
+        "tokens_index": 213.739115,
+        "spend_index": 149.58046
+      }
+    },
+    {
+      "week_end": "2026-08-09",
+      "equity_date": "2026-08-07",
+      "adjusted_closes": {
+        "NVDA": 223.35270691,
+        "AAPL": 312.82229614,
+        "MSFT": 498.08834839,
+        "GOOGL": 353.79943848,
+        "AMZN": 274.48001099,
+        "META": 591.63305664,
+        "TSLA": 328.57998657,
+        "SPY": 771.34460449
+      },
+      "tpi": 2.2872,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.37956476,
+        "tokens_index": 268.579111,
+        "spend_index": 150.04676
+      }
+    },
+    {
+      "week_end": "2026-08-16",
+      "equity_date": "2026-08-14",
+      "adjusted_closes": {
+        "NVDA": 224.54943848,
+        "AAPL": 305.69772339,
+        "MSFT": 493.51580811,
+        "GOOGL": 345.41131592,
+        "AMZN": 262.6499939,
+        "META": 589.38482666,
+        "TSLA": 342.26998901,
+        "SPY": 774.41699219
+      },
+      "tpi": 2.2129,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.35425711,
+        "tokens_index": 305.359122,
+        "spend_index": 159.220134
+      }
+    },
+    {
+      "week_end": "2026-08-23",
+      "equity_date": "2026-08-21",
+      "adjusted_closes": {
+        "NVDA": 214.13775635,
+        "AAPL": 309.11514282,
+        "MSFT": 482.30828857,
+        "GOOGL": 344.33288574,
+        "AMZN": 258.63000488,
+        "META": 549.46636963,
+        "TSLA": 362.85998535,
+        "SPY": 763.82324219
+      },
+      "tpi": 2.3525,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.34970585,
+        "tokens_index": 325.228009,
+        "spend_index": 167.4015
+      }
+    },
+    {
+      "week_end": "2026-08-30",
+      "equity_date": "2026-08-28",
+      "adjusted_closes": {
+        "NVDA": 216.96008301,
+        "AAPL": 319.45727539,
+        "MSFT": 512.53991699,
+        "GOOGL": 346.10037231,
+        "AMZN": 266.42999268,
+        "META": 577.56420898,
+        "TSLA": 348.75,
+        "SPY": 767.4442749
+      },
+      "tpi": 2.3429,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.29428921,
+        "tokens_index": 403.654468,
+        "spend_index": 174.844753
+      }
+    },
+    {
+      "week_end": "2026-09-06",
+      "equity_date": "2026-09-04",
+      "adjusted_closes": {
+        "NVDA": 229.7353363,
+        "AAPL": 319.72705078,
+        "MSFT": 498.73657227,
+        "GOOGL": 338.19909668,
+        "AMZN": 258.51000977,
+        "META": 616.28363037,
+        "TSLA": 354.07998657,
+        "SPY": 768.28222656
+      },
+      "tpi": 2.3429,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.28525668,
+        "tokens_index": 469.739821,
+        "spend_index": 197.224886
+      }
+    },
+    {
+      "week_end": "2026-09-13",
+      "equity_date": "2026-09-11",
+      "adjusted_closes": {
+        "NVDA": 217.94166565,
+        "AAPL": 332.0177002,
+        "MSFT": 494.67440796,
+        "GOOGL": 338.23907471,
+        "AMZN": 256.77999878,
+        "META": 647.51904297,
+        "TSLA": 365.44000244,
+        "SPY": 762.39678955
+      },
+      "tpi": 2.4056,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.27932593,
+        "tokens_index": 500.192772,
+        "spend_index": 205.644535
+      }
+    },
+    {
+      "week_end": "2026-09-20",
+      "equity_date": "2026-09-18",
+      "adjusted_closes": {
+        "NVDA": 221.91531372,
+        "AAPL": 335.87478638,
+        "MSFT": 492.82797241,
+        "GOOGL": 349.27056885,
+        "AMZN": 253.71000671,
+        "META": 665.22503662,
+        "TSLA": 364.26998901,
+        "SPY": 761.69000244
+      },
+      "tpi": 2.3244,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.30411638,
+        "tokens_index": 516.229065,
+        "spend_index": 231.073835
+      }
+    },
+    {
+      "week_end": "2026-09-27",
+      "equity_date": "2026-09-25",
+      "adjusted_closes": {
+        "NVDA": 224.71086121,
+        "AAPL": 340.81106567,
+        "MSFT": 515.17480469,
+        "GOOGL": 343.65490723,
+        "AMZN": 249.66999817,
+        "META": 751.65997314,
+        "TSLA": 372.10998535,
+        "SPY": 771.34997559
+      },
+      "tpi": 2.1307,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.25737423,
+        "tokens_index": 555.328414,
+        "spend_index": 210.369831
+      }
+    },
+    {
+      "week_end": "2026-10-04",
+      "equity_date": "2026-10-02",
+      "adjusted_closes": {
+        "NVDA": 233.57667542,
+        "AAPL": 333.43664551,
+        "MSFT": 516.53222656,
+        "GOOGL": 343.23519897,
+        "AMZN": 251.52000427,
+        "META": 728.08001709,
+        "TSLA": 370.58999634,
+        "SPY": 769.64001465
+      },
+      "tpi": 2.1307,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.26531904,
+        "tokens_index": 569.215167,
+        "spend_index": 222.286652
+      }
+    },
+    {
+      "week_end": "2026-10-11",
+      "equity_date": "2026-10-09",
+      "adjusted_closes": {
+        "NVDA": 228.91412354,
+        "AAPL": 336.38442993,
+        "MSFT": 534.03839111,
+        "GOOGL": 351.38891602,
+        "AMZN": 262.42999268,
+        "META": 718.66998291,
+        "TSLA": 382.70001221,
+        "SPY": 778.57000732
+      },
+      "tpi": 1.9358,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.23462615,
+        "tokens_index": 757.220089,
+        "spend_index": 261.497204
+      }
+    },
+    {
+      "week_end": "2026-10-18",
+      "equity_date": "2026-10-16",
+      "adjusted_closes": {
+        "NVDA": 213.78831482,
+        "AAPL": 343.19921875,
+        "MSFT": 528.02996826,
+        "GOOGL": 340.32745361,
+        "AMZN": 250.0,
+        "META": 709.33001709,
+        "TSLA": 354.72000122,
+        "SPY": 763.25
+      },
+      "tpi": 2.0462,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.23308678,
+        "tokens_index": 700.690921,
+        "spend_index": 240.387918
+      }
+    },
+    {
+      "week_end": "2026-10-25",
+      "equity_date": "2026-10-23",
+      "adjusted_closes": {
+        "NVDA": 210.62336731,
+        "AAPL": 347.46600342,
+        "MSFT": 523.49871826,
+        "GOOGL": 319.96316528,
+        "AMZN": 248.0,
+        "META": 642.61999512,
+        "TSLA": 372.22000122,
+        "SPY": 759.9699707
+      },
+      "tpi": 1.9723,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.20170578,
+        "tokens_index": 837.654535,
+        "spend_index": 248.686265
+      }
+    },
+    {
+      "week_end": "2026-11-01",
+      "equity_date": "2026-10-30",
+      "adjusted_closes": {
+        "NVDA": 204.31344604,
+        "AAPL": 344.36834717,
+        "MSFT": 520.90368652,
+        "GOOGL": 279.62426758,
+        "AMZN": 240.3500061,
+        "META": 614.98999023,
+        "TSLA": 399.80999756,
+        "SPY": 755.7199707
+      },
+      "tpi": 1.8905,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.17518586,
+        "tokens_index": 943.166328,
+        "spend_index": 243.195671
+      }
+    },
+    {
+      "week_end": "2026-11-08",
+      "equity_date": "2026-11-06",
+      "adjusted_closes": {
+        "NVDA": 186.34217834,
+        "AAPL": 342.11004639,
+        "MSFT": 529.5869751,
+        "GOOGL": 284.56048584,
+        "AMZN": 259.29998779,
+        "META": 610.15002441,
+        "TSLA": 358.22000122,
+        "SPY": 735.28997803
+      },
+      "tpi": 1.8653,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.16615213,
+        "tokens_index": 982.661644,
+        "spend_index": 240.313637
+      }
+    },
+    {
+      "week_end": "2026-11-15",
+      "equity_date": "2026-11-13",
+      "adjusted_closes": {
+        "NVDA": 162.59013367,
+        "AAPL": 356.26998901,
+        "MSFT": 522.86993408,
+        "GOOGL": 295.54199219,
+        "AMZN": 266.66000366,
+        "META": 641.69000244,
+        "TSLA": 390.22000122,
+        "SPY": 754.36999512
+      },
+      "tpi": 1.9097,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.17006019,
+        "tokens_index": 962.87471,
+        "spend_index": 241.01327
+      }
+    },
+    {
+      "week_end": "2026-11-22",
+      "equity_date": "2026-11-20",
+      "adjusted_closes": {
+        "NVDA": 125.32968903,
+        "AAPL": 342.55999756,
+        "MSFT": 484.51998901,
+        "GOOGL": 265.08551025,
+        "AMZN": 246.82000732,
+        "META": 560.84002686,
+        "TSLA": 345.82000732,
+        "SPY": 689.80999756
+      },
+      "tpi": 1.6502,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.15063723,
+        "tokens_index": 1093.167901,
+        "spend_index": 242.374933
+      }
+    },
+    {
+      "week_end": "2026-11-29",
+      "equity_date": "2026-11-27",
+      "adjusted_closes": {
+        "NVDA": 150.24986267,
+        "AAPL": 358.54000854,
+        "MSFT": 492.8500061,
+        "GOOGL": 274.74804688,
+        "AMZN": 254.11999512,
+        "META": 628.96002197,
+        "TSLA": 400.0,
+        "SPY": 728.32000732
+      },
+      "tpi": 1.6502,
+      "rankings_tokens": null,
+      "paid_sample": {
+        "effective_price": 0.14266483,
+        "tokens_index": 1282.819602,
+        "spend_index": 269.371114
+      }
+    },
+    {
+      "week_end": "2026-12-06",
+      "equity_date": "2026-12-04",
+      "adjusted_closes": {
+        "NVDA": 138.80999756,
+        "AAPL": 345.86999512,
+        "MSFT": 450.0,
+        "GOOGL": 285.17001343,
+        "AMZN": 254.52000427,
+        "META": 625.70001221,
+        "TSLA": 410.6499939,
+        "SPY": 728.08001709
+      },
+      "tpi": 1.7021,
+      "rankings_tokens": null,
+      "paid_sample": null
+    }
+  ]
+}

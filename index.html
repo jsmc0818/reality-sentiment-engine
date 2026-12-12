@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Compare market pressure, business resilience and priced expectations. Transparent research for investing through uncertainty."><meta name="theme-color" content="#131314">
 <title>Reality Sentiment Engine | Expectations Dashboard</title>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="model.js" defer></script><script src="app.js" defer></script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="model.js" defer></script><script src="app.js" defer></script><script src="inference.js" defer></script>
 </head><body>
 <a class="skip" href="#main">Skip to dashboard</a>
 <header class="site-header">
@@ -23,7 +23,63 @@
 <div class="map-layout"><div class="vertical-axis">Reference upside / downside</div><div class="map-inner"><div class="map-y-ticks" aria-hidden="true"><span>+60%</span><span>0%</span><span>−60%</span></div><div class="opportunity-map" role="group" aria-label="Stocks by price pressure and reference valuation. Select a stock to open its research."><div class="map-zone zone-tl"><strong>FEAR + DISCOUNT</strong><span>Test the business thesis</span></div><div class="map-zone zone-tr"><strong>MOMENTUM + DISCOUNT</strong><span>Challenge the model</span></div><div class="map-zone zone-bl"><strong>FEAR + PREMIUM</strong><span>A decline may be justified</span></div><div class="map-zone zone-br"><strong>OPTIMISM + PREMIUM</strong><span>How much success is priced in?</span></div><div class="map-crosshair horizontal"></div><div class="map-crosshair vertical"></div><div id="map-points"></div></div><div class="map-x-labels"><span>0 / SELLING PRESSURE</span><span>50 / NEUTRAL</span><span>BUYING PRESSURE / 100</span></div></div></div><div class="map-foot"><span>Fear and exuberance are interpretations of price behavior.</span><span id="map-coverage">Fresh evidence required to place a stock.</span></div></section>
 <aside class="signal-panel panel" aria-labelledby="signal-title"><div class="panel-heading"><div><p class="eyebrow">COVERAGE MONITOR</p><h2 id="signal-title">Research status</h2></div><span class="tag">7 NAMES</span></div><div id="signal-status"><p class="context-empty">Checking company evidence.</p></div><div class="signal-footer"><span class="dot cyan"></span>Each signal requires fresh evidence</div></aside></div>
 <section id="watchlist" class="panel watchlist-panel" aria-labelledby="watchlist-title"><div class="panel-heading"><div><p class="eyebrow">COMPANY SCREEN</p><h2 id="watchlist-title">Coverage universe</h2></div><label class="filter-label">Show<select id="state-filter"><option value="all">All setups</option><option value="discount">Reference discounts</option><option value="premium">Demanding valuations</option><option value="unclear">Limited / stale evidence</option></select></label></div><div class="table-scroll"><table class="watchlist"><thead><tr><th scope="col">Company</th><th scope="col">Close / 1D</th><th scope="col">Price pressure</th><th scope="col">Business evidence</th><th scope="col">Reference upside</th><th scope="col">Research setup</th><th scope="col"><span class="sr-only">Open research</span></th></tr></thead><tbody id="watchlist-body"></tbody></table></div><p class="table-note"><strong>Model reference, not a price target.</strong> Price pressure is a mood proxy; labels are research setups. Reference: latest-quarter revenue growth capped at 25%, TTM operating margin, 10% discount rate. Inspect all assumptions in the research lab.</p></section></section>
-<section id="history" class="history-section" aria-labelledby="history-title"><div class="section-heading"><div><p class="eyebrow">02 / HISTORICAL EVIDENCE</p><h2 id="history-title">Dislocation history</h2><p>Price pressure, operating trajectory, and dated observations for the selected company.</p></div><div id="history-tabs" class="stock-tabs" role="group" aria-label="Choose a company for historical evidence"></div></div><div id="history-content" aria-live="polite"></div></section>
+<section id="history" class="history-section" aria-labelledby="history-title"><div class="section-heading"><div><p class="eyebrow">02 / HISTORICAL EVIDENCE</p><h2 id="history-title">Dislocation history</h2><p>Price pressure, operating trajectory, and dated observations for the selected company.</p></div><div id="history-tabs" class="stock-tabs" role="group" aria-label="Choose a company for historical evidence"></div></div><div id="history-content" aria-live="polite"></div>
+<section id="inference-cycle" class="panel inference-cycle" aria-labelledby="inference-title">
+  <div class="panel-heading">
+    <div><h3 id="inference-title">AI Inference Cycle</h3><p>Frontier token prices, usage, and stock performance by week.</p></div>
+    <p id="inference-coverage" class="inference-coverage"></p>
+  </div>
+  <p id="inference-loading" class="chart-note" role="status">Loading weekly observations…</p>
+  <div id="inference-content" hidden>
+    <div class="inference-controls">
+      <label for="inference-stock">Stock <select id="inference-stock"></select></label>
+      <label for="inference-usage">Usage view
+        <select id="inference-usage">
+          <option id="inference-rankings-option" value="rankings">OpenRouter rankings</option>
+          <option value="paid">2026 paid study</option>
+        </select>
+      </label>
+      <div class="inference-week">
+        <label for="inference-week">Week ending</label>
+        <output id="inference-week-label" for="inference-week"></output>
+        <input id="inference-week" type="range" min="0" step="1">
+      </div>
+    </div>
+    <dl class="inference-readings">
+      <div><dt id="inference-market-label">NVDA vs SPY</dt><dd id="inference-market-value"></dd><dd id="inference-market-detail"></dd></div>
+      <div><dt>P · Token price</dt><dd id="inference-price-value"></dd><dd id="inference-price-detail"></dd></div>
+      <div><dt id="inference-quantity-label">Q · OpenRouter usage</dt><dd id="inference-quantity-value"></dd><dd id="inference-quantity-detail"></dd></div>
+    </dl>
+    <div class="inference-plot">
+      <div class="inference-plot-heading">
+        <h4>Token price and stocks</h4><span id="inference-baseline"></span>
+      </div>
+      <ul class="inference-legend" aria-label="Price chart legend">
+        <li><i class="inference-stock-key"></i><span id="inference-stock-key">NVDA</span></li>
+        <li><i class="inference-benchmark-key"></i>SPY</li>
+        <li><i class="inference-price-key"></i>Frontier list price (P)</li>
+        <li id="inference-paid-key"><i class="inference-paid-key"></i>OpenRouter paid price</li>
+      </ul>
+      <svg id="inference-prices" height="232" role="img"></svg>
+      <div class="inference-plot-heading">
+        <h4>Token usage</h4><span id="inference-volume-units"></span>
+      </div>
+      <ul class="inference-legend" aria-label="Usage chart legend">
+        <li><i class="inference-usage-key"></i><span id="inference-usage-key"></span></li>
+        <li id="inference-spend-key"><i class="inference-spend-key"></i>Paid spend</li>
+      </ul>
+      <svg id="inference-volume" height="156" role="img"></svg>
+    </div>
+    <details class="inference-sources">
+      <summary>Sources and methodology</summary>
+      <p>Weeks run Monday through Sunday UTC. Stock and SPY returns use the last adjusted close in each week from <a href="https://finance.yahoo.com/">Yahoo Finance</a>.</p>
+      <p>Friday snapshots from <a href="https://tokenpriceindex.com/data">Token Price Index</a> track published frontier-model rates with a 70% input and 30% output blend. Data licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+      <p>Public rankings usage sums prompt and completion tokens across named models and the Other bucket for all seven days. It is a proxy for demand on one platform. Source: <a href="https://openrouter.ai/rankings">OpenRouter (openrouter.ai/rankings)</a><span id="inference-rankings-stamp"></span> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+      <p>The <a href="https://openrouter.ai/state-of-ai/2026#fig-V.11">2026 paid study</a> shows realized prices, paid tokens, and spend from the same OpenRouter sample through <span id="inference-paid-through"></span>.</p>
+    </details>
+  </div>
+</section>
+</section>
 <section id="research" class="research-section" aria-labelledby="research-title"><div class="section-heading"><div><p class="eyebrow">COMPANY / RESEARCH</p><h2 id="research-title">Company research</h2><p>Review operating evidence and test the assumptions behind valuation.</p></div><div id="stock-tabs" class="stock-tabs" role="group" aria-label="Choose a company"></div></div><div id="stock-detail" aria-live="polite"></div><div id="lab" class="lab-grid" hidden>
 <section class="panel assumptions-panel" aria-labelledby="assumptions-title"><div class="panel-heading"><div><p class="eyebrow">YOUR ASSUMPTIONS</p><h3 id="assumptions-title">Scenario assumptions</h3></div><button class="quiet-button" id="reset-model">Reset</button></div><p class="small muted">Local exploration only. Controls do not alter published watchlist assumptions or your other devices.</p><div id="assumption-controls"></div><p class="input-note">Growth applies for five years. Operating margin transitions from today's level to your year-five assumption.</p></section>
 <section class="panel valuation-panel" aria-labelledby="valuation-title"><div class="panel-heading"><div><p class="eyebrow">PRICED EXPECTATIONS</p><h3 id="valuation-title">Valuation sensitivity</h3></div><span class="tag" id="model-status">REFERENCE SCENARIO</span></div><div id="valuation-output" aria-live="polite"></div><details class="math-details"><summary>Inspect the cash-flow model</summary><div id="cashflow-table" class="table-scroll"></div><p>FCFF = revenue × operating margin × (1 − tax) − net reinvestment. Net reinvestment = positive revenue change ÷ sales-to-capital. Terminal cash flow uses terminal growth and year-five margin. Equity value = discounted FCFF + cash − debt, floored at zero.</p><p>Five-year model; no separate option value, acquisitions or future share issuance. Stock compensation remains an expense in operating profit. Cash and reported debt are simplified proxies. Terminal assumptions can dominate the result.</p></details></section></div></section>
