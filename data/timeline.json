@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-12T03:32:07+00:00",
+  "generated_at_utc": "2026-12-13T02:07:59+00:00",
   "methodology_start": "2026-09-02",
   "scopes": {
     "sp500": [
@@ -367,8 +367,8 @@
       {
         "date": "2026-12-11",
         "panic": 62.8,
-        "fundamentals": 56.9,
-        "fundamental_discrepancy": 19.7
+        "fundamentals": 65.2,
+        "fundamental_discrepancy": 28.0
       }
     ],
     "ndx100": [
@@ -735,8 +735,8 @@
       {
         "date": "2026-12-11",
         "panic": 62.4,
-        "fundamentals": 72.0,
-        "fundamental_discrepancy": 34.4
+        "fundamentals": 82.3,
+        "fundamental_discrepancy": 44.7
       }
     ],
     "mag7": [

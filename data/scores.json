@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-11",
-  "generated_at_utc": "2026-12-12T03:32:07+00:00",
+  "generated_at_utc": "2026-12-13T02:07:59+00:00",
   "refresh_policy": {
     "mode": "scheduled_static_publication",
     "stale_after_business_days": 1,
@@ -9,8 +9,8 @@
   "scopes": {
     "sp500": {
       "panic": 62.8,
-      "fundamentals": 56.9,
-      "fundamental_discrepancy": 19.7,
+      "fundamentals": 65.2,
+      "fundamental_discrepancy": 28.0,
       "coverage": {
         "panic_pct": 100.0,
         "panic_ready": true,
@@ -27,7 +27,7 @@
         "label": "NORMAL: lower stress, resilient consensus revisions",
         "transition": "inactive"
       },
-      "verdict": "Panic 63 / Consensus Earnings Health 57. Sentiment offers no edge; decisions belong to stock selection.",
+      "verdict": "Panic 63 / Consensus Earnings Health 65. Sentiment offers no edge; decisions belong to stock selection.",
       "analyst_eps": {
         "analyst_eps_target_weight_pct": 56.4,
         "analyst_eps_revision_30d_coverage_pct": 56.4,
@@ -37,22 +37,22 @@
         "analyst_eps_common_cohort_pct": 100.0,
         "n_analyst_trends": 30,
         "analyst_eps_effective_name_count": 16.2,
-        "analyst_eps_owned_30d_coverage_pct": 53.4,
-        "analyst_eps_owned_60d_coverage_pct": 42.8,
-        "analyst_eps_owned_90d_coverage_pct": 40.9,
-        "analyst_eps_owned_common_coverage_pct": 40.9,
-        "analyst_eps_revision_30d_pct": 0.408,
-        "analyst_eps_revision_60d_pct": 1.206,
-        "analyst_eps_revision_90d_pct": 2.31,
+        "analyst_eps_owned_30d_coverage_pct": 55.9,
+        "analyst_eps_owned_60d_coverage_pct": 45.3,
+        "analyst_eps_owned_90d_coverage_pct": 43.4,
+        "analyst_eps_owned_common_coverage_pct": 43.4,
+        "analyst_eps_revision_30d_pct": 1.945,
+        "analyst_eps_revision_60d_pct": 2.743,
+        "analyst_eps_revision_90d_pct": 3.852,
         "analyst_eps_up_breadth_30d_pct": 36.7,
-        "analyst_eps_neutral_breadth_30d_pct": 36.7,
-        "analyst_eps_down_breadth_30d_pct": 26.7,
-        "analyst_eps_name_breadth_30d_pct": 55.0,
-        "analyst_eps_cap_weighted_breadth_30d_pct": 57.5,
+        "analyst_eps_neutral_breadth_30d_pct": 33.3,
+        "analyst_eps_down_breadth_30d_pct": 30.0,
+        "analyst_eps_name_breadth_30d_pct": 53.3,
+        "analyst_eps_cap_weighted_breadth_30d_pct": 57.0,
         "analyst_eps_sector_coverage_pct": 100.0,
-        "analyst_eps_sector_breadth_30d_pct": 48.6,
-        "analyst_eps_revision_breadth_30d_pct": 51.8,
-        "analyst_eps_revision_7d_pct": 0.03
+        "analyst_eps_sector_breadth_30d_pct": 45.5,
+        "analyst_eps_revision_breadth_30d_pct": 49.4,
+        "analyst_eps_revision_7d_pct": 1.57
       },
       "components": {
         "panic": {
@@ -63,13 +63,13 @@
           "put_call": 40.4
         },
         "fundamentals": {
-          "revision_score": 60.3,
-          "revision_breadth": 51.8
+          "revision_score": 75.7,
+          "revision_breadth": 49.4
         },
         "entry": {
-          "forward_pe": 16.72,
-          "equity_risk_premium_pts": 1.05,
-          "trailing_pe": 21.8
+          "forward_pe": 17.02,
+          "equity_risk_premium_pts": 0.95,
+          "trailing_pe": 21.91
         }
       },
       "data_quality": {
@@ -122,8 +122,8 @@
     },
     "ndx100": {
       "panic": 62.4,
-      "fundamentals": 72.0,
-      "fundamental_discrepancy": 34.4,
+      "fundamentals": 82.3,
+      "fundamental_discrepancy": 44.7,
       "coverage": {
         "panic_pct": 100.0,
         "panic_ready": true,
@@ -140,7 +140,7 @@
         "label": "NORMAL: lower stress, resilient consensus revisions",
         "transition": "inactive"
       },
-      "verdict": "Panic 62 / Consensus Earnings Health 72. Sentiment offers no edge; decisions belong to stock selection.",
+      "verdict": "Panic 62 / Consensus Earnings Health 82. Sentiment offers no edge; decisions belong to stock selection.",
       "analyst_eps": {
         "analyst_eps_target_weight_pct": 86.7,
         "analyst_eps_revision_30d_coverage_pct": 86.7,
@@ -150,13 +150,13 @@
         "analyst_eps_common_cohort_pct": 100.0,
         "n_analyst_trends": 30,
         "analyst_eps_effective_name_count": 13.7,
-        "analyst_eps_owned_30d_coverage_pct": 81.9,
-        "analyst_eps_owned_60d_coverage_pct": 68.7,
-        "analyst_eps_owned_90d_coverage_pct": 64.9,
-        "analyst_eps_owned_common_coverage_pct": 64.9,
-        "analyst_eps_revision_30d_pct": 0.806,
-        "analyst_eps_revision_60d_pct": 3.84,
-        "analyst_eps_revision_90d_pct": 4.964,
+        "analyst_eps_owned_30d_coverage_pct": 86.1,
+        "analyst_eps_owned_60d_coverage_pct": 72.9,
+        "analyst_eps_owned_90d_coverage_pct": 69.1,
+        "analyst_eps_owned_common_coverage_pct": 69.1,
+        "analyst_eps_revision_30d_pct": 2.509,
+        "analyst_eps_revision_60d_pct": 5.541,
+        "analyst_eps_revision_90d_pct": 6.669,
         "analyst_eps_up_breadth_30d_pct": 46.7,
         "analyst_eps_neutral_breadth_30d_pct": 36.7,
         "analyst_eps_down_breadth_30d_pct": 16.7,
@@ -165,7 +165,7 @@
         "analyst_eps_sector_coverage_pct": 100.0,
         "analyst_eps_sector_breadth_30d_pct": 68.8,
         "analyst_eps_revision_breadth_30d_pct": 66.9,
-        "analyst_eps_revision_7d_pct": 0.085
+        "analyst_eps_revision_7d_pct": 1.791
       },
       "components": {
         "panic": {
@@ -176,13 +176,13 @@
           "put_call": 40.4
         },
         "fundamentals": {
-          "revision_score": 75.5,
+          "revision_score": 92.5,
           "revision_breadth": 66.9
         },
         "entry": {
-          "forward_pe": 17.02,
-          "equity_risk_premium_pts": 0.94,
-          "trailing_pe": 23.36
+          "forward_pe": 17.45,
+          "equity_risk_premium_pts": 0.8,
+          "trailing_pe": 23.52
         }
       },
       "data_quality": {
@@ -267,9 +267,9 @@
         "analyst_eps_owned_60d_coverage_pct": 85.7,
         "analyst_eps_owned_90d_coverage_pct": 85.7,
         "analyst_eps_owned_common_coverage_pct": 85.7,
-        "analyst_eps_revision_30d_pct": 0.521,
-        "analyst_eps_revision_60d_pct": 0.515,
-        "analyst_eps_revision_90d_pct": 1.26,
+        "analyst_eps_revision_30d_pct": 0.52,
+        "analyst_eps_revision_60d_pct": 0.514,
+        "analyst_eps_revision_90d_pct": 1.259,
         "analyst_eps_up_breadth_30d_pct": 42.9,
         "analyst_eps_neutral_breadth_30d_pct": 28.6,
         "analyst_eps_down_breadth_30d_pct": 28.6,
@@ -277,7 +277,7 @@
         "analyst_eps_cap_weighted_breadth_30d_pct": 57.1,
         "analyst_eps_sector_coverage_pct": 100.0,
         "analyst_eps_revision_breadth_30d_pct": 57.1,
-        "analyst_eps_revision_7d_pct": 0.041
+        "analyst_eps_revision_7d_pct": 0.04
       },
       "components": {
         "panic": {
@@ -294,8 +294,8 @@
         "entry": {
           "forward_pe": 18.65,
           "equity_risk_premium_pts": 0.43,
-          "trailing_pe": 22.5,
-          "divergence_pts": 25.27
+          "trailing_pe": 22.64,
+          "divergence_pts": 25.25
         }
       },
       "data_quality": {
