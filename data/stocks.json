@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "methodology": "expectations-v1",
-  "generated_at": "2026-12-30T18:00:00+00:00",
+  "generated_at": "2026-12-31T03:07:03+00:00",
   "stocks": [
     {
       "symbol": "MSFT",
@@ -16,25 +16,20 @@
       "question": "Can cloud and AI demand earn an adequate return on the infrastructure required to serve it?",
       "countercase": "Strong revenue growth can coexist with weaker owner cash flow when capital spending and depreciation rise.",
       "invalidation": "Reassess if cloud growth weakens while infrastructure commitments and cash outflows keep rising.",
-      "collected_at": "2026-12-30T18:00:00+00:00",
+      "collected_at": "2026-12-31T03:07:03+00:00",
       "status": "available",
       "market": {
-        "price": 461.8399963378906,
-        "price_date": "2026-12-29",
-        "change_1d_pct": -0.40756789590079556,
-        "return_1w_pct": 0.6713720696446934,
-        "return_3m_pct": -9.082802587566597,
-        "relative_return_3m_pts": -5.742112128899446,
-        "distance_200d_pct": 2.690364335386919,
-        "drawdown_1y_pct": -16.744842754770495,
-        "volume_balance": 0.048513970735422636,
-        "mood": 41.6,
+        "price": 462.1700134277344,
+        "price_date": "2026-12-30",
+        "change_1d_pct": 0.07145701811461791,
+        "return_1w_pct": 0.7103810637401731,
+        "return_3m_pct": -9.716748903561069,
+        "relative_return_3m_pts": -5.698907711846546,
+        "distance_200d_pct": 2.6899900043166003,
+        "drawdown_1y_pct": -16.68535110197642,
+        "volume_balance": 0.15061187914053364,
+        "mood": 42.27,
         "history": [
-          {
-            "date": "2026-07-01",
-            "close": 384.2799987792969,
-            "pressure": 36.26
-          },
           {
             "date": "2026-07-02",
             "close": 390.489990234375,
@@ -659,9 +654,14 @@
             "date": "2026-12-29",
             "close": 461.8399963378906,
             "pressure": 41.6
+          },
+          {
+            "date": "2026-12-30",
+            "close": 462.1700134277344,
+            "pressure": 42.27
           }
         ],
-        "market_cap": 3429713754855.6826
+        "market_cap": 3432164459908.9683
       },
       "financials": {
         "period_end": "2026-09-30",
@@ -716,11 +716,11 @@
         "revision_90d_pct": 2.4662053328301954
       },
       "previous_observation": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "period_end": "2026-09-30",
         "revenue": 346445000000.0,
         "operating_margin_pct": 47.10444659325434,
-        "mood": 44.54
+        "mood": 43.72
       }
     },
     {
@@ -736,25 +736,20 @@
       "question": "How much durable demand remains after the current infrastructure buildout?",
       "countercase": "Exceptional current margins and growth may normalize as customers improve utilization or deploy alternative chips.",
       "invalidation": "Reassess if customer spending slows, inventory builds, or pricing power deteriorates across product cycles.",
-      "collected_at": "2026-12-30T18:00:00+00:00",
+      "collected_at": "2026-12-31T03:07:03+00:00",
       "status": "available",
       "market": {
-        "price": 140.11000061035156,
-        "price_date": "2026-12-29",
-        "change_1d_pct": -1.2266516872013966,
-        "return_1w_pct": -0.9403293326480711,
-        "return_3m_pct": -38.236023740077975,
-        "relative_return_3m_pts": -34.89533328141082,
-        "distance_200d_pct": -28.936181048307287,
-        "drawdown_1y_pct": -41.34177779293915,
-        "volume_balance": 0.010851243293350427,
-        "mood": 10.11,
+        "price": 136.6699981689453,
+        "price_date": "2026-12-30",
+        "change_1d_pct": -2.455215492413676,
+        "return_1w_pct": 1.2895616894792683,
+        "return_3m_pct": -40.061109955626726,
+        "relative_return_3m_pts": -36.04326876391221,
+        "distance_200d_pct": -30.600272439144728,
+        "drawdown_1y_pct": -42.781963552141356,
+        "volume_balance": -0.06717249266008371,
+        "mood": 9.33,
         "history": [
-          {
-            "date": "2026-07-01",
-            "close": 197.5800018310547,
-            "pressure": 56.68
-          },
           {
             "date": "2026-07-02",
             "close": 194.8300018310547,
@@ -1379,9 +1374,14 @@
             "date": "2026-12-29",
             "close": 140.11000061035156,
             "pressure": 10.11
+          },
+          {
+            "date": "2026-12-30",
+            "close": 136.6699981689453,
+            "pressure": 9.33
           }
         ],
-        "market_cap": 3362640022521.4556
+        "market_cap": 3280079901782.6885
       },
       "financials": {
         "period_end": "2026-10-31",
@@ -1436,11 +1436,11 @@
         "revision_90d_pct": 5.7569935753634445
       },
       "previous_observation": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "period_end": "2026-10-31",
         "revenue": 361807000000.0,
         "operating_margin_pct": 66.08191660194524,
-        "mood": 10.7
+        "mood": 10.06
       }
     },
     {
@@ -1456,25 +1456,20 @@
       "question": "Can AI investment defend search economics while expanding cloud profit?",
       "countercase": "Cheap-looking earnings can be misleading if AI changes search monetization or materially increases the cost per query.",
       "invalidation": "Reassess if search economics weaken persistently or capital intensity rises without corresponding cash generation.",
-      "collected_at": "2026-12-30T18:00:00+00:00",
+      "collected_at": "2026-12-31T03:07:03+00:00",
       "status": "available",
       "market": {
-        "price": 285.54998779296875,
-        "price_date": "2026-12-29",
-        "change_1d_pct": -1.5887840539556164,
-        "return_1w_pct": -1.5887840539556164,
-        "return_3m_pct": -16.176733940088628,
-        "relative_return_3m_pts": -12.836043481421477,
-        "distance_200d_pct": -14.329820064575093,
-        "drawdown_1y_pct": -28.93429182283893,
-        "volume_balance": -0.12250962002734159,
-        "mood": 21.21,
+        "price": 282.04998779296875,
+        "price_date": "2026-12-30",
+        "change_1d_pct": -1.2257048326465347,
+        "return_1w_pct": -2.7145506588931334,
+        "return_3m_pct": -17.964548937069914,
+        "relative_return_3m_pts": -13.946707745355392,
+        "distance_200d_pct": -15.350809695567946,
+        "drawdown_1y_pct": -29.80534764232088,
+        "volume_balance": -0.23009747051075163,
+        "mood": 17.62,
         "history": [
-          {
-            "date": "2026-07-01",
-            "close": 361.2099914550781,
-            "pressure": 79.44
-          },
           {
             "date": "2026-07-02",
             "close": 359.9100036621094,
@@ -2099,9 +2094,14 @@
             "date": "2026-12-29",
             "close": 285.54998779296875,
             "pressure": 21.21
+          },
+          {
+            "date": "2026-12-30",
+            "close": 282.04998779296875,
+            "pressure": 17.62
           }
         ],
-        "market_cap": 3510551298179.879
+        "market_cap": 3467522192838.773
       },
       "financials": {
         "period_end": "2026-09-30",
@@ -2156,11 +2156,11 @@
         "revision_90d_pct": -0.24061771476034094
       },
       "previous_observation": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "period_end": "2026-09-30",
         "revenue": 471098000000.0,
         "operating_margin_pct": 33.321304696687314,
-        "mood": 23.65
+        "mood": 24.63
       }
     },
     {
@@ -2176,25 +2176,20 @@
       "question": "Can cloud and advertising profits fund growth while retail efficiency improves?",
       "countercase": "Consolidated margins can conceal very different businesses; lease obligations and capital spending can absorb operating gains.",
       "invalidation": "Reassess if AWS returns weaken and retail cash generation fails to offset investment requirements.",
-      "collected_at": "2026-12-30T18:00:00+00:00",
+      "collected_at": "2026-12-31T03:07:03+00:00",
       "status": "available",
       "market": {
-        "price": 273.989990234375,
-        "price_date": "2026-12-29",
-        "change_1d_pct": -0.018252192740930706,
-        "return_1w_pct": 1.6207978622980512,
-        "return_3m_pct": 11.075522871945754,
-        "relative_return_3m_pts": 14.416213330612903,
-        "distance_200d_pct": 8.923935610479017,
-        "drawdown_1y_pct": -3.531441154592141,
-        "volume_balance": 0.16651139290119274,
-        "mood": 74.79,
+        "price": 271.8399963378906,
+        "price_date": "2026-12-30",
+        "change_1d_pct": -0.7846979718657776,
+        "return_1w_pct": -0.3628597599599881,
+        "return_3m_pct": 9.106964879490786,
+        "relative_return_3m_pts": 13.124806071205308,
+        "distance_200d_pct": 7.940263132750602,
+        "drawdown_1y_pct": -4.2884279793401925,
+        "volume_balance": 0.062462788958893,
+        "mood": 71.0,
         "history": [
-          {
-            "date": "2026-07-01",
-            "close": 241.6999969482422,
-            "pressure": 63.5
-          },
           {
             "date": "2026-07-02",
             "close": 242.6699981689453,
@@ -2819,9 +2814,14 @@
             "date": "2026-12-29",
             "close": 273.989990234375,
             "pressure": 74.79
+          },
+          {
+            "date": "2026-12-30",
+            "close": 271.8399963378906,
+            "pressure": 71.0
           }
         ],
-        "market_cap": 2962691545729.398
+        "market_cap": 2939443438929.106
       },
       "financials": {
         "period_end": "2026-09-30",
@@ -2876,11 +2876,11 @@
         "revision_90d_pct": 1.568738877506767
       },
       "previous_observation": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "period_end": "2026-09-30",
         "revenue": 797455000000.0,
         "operating_margin_pct": 13.087384241117054,
-        "mood": 67.8
+        "mood": 73.47
       }
     },
     {
@@ -2896,25 +2896,20 @@
       "question": "Will AI-driven monetization justify the growing investment base?",
       "countercase": "Better ad performance may already be priced in while infrastructure spending and speculative projects reduce cash available to owners.",
       "invalidation": "Reassess if ad growth and monetization weaken while investment commitments continue to expand.",
-      "collected_at": "2026-12-30T18:00:00+00:00",
+      "collected_at": "2026-12-31T03:07:03+00:00",
       "status": "available",
       "market": {
-        "price": 722.0700073242188,
-        "price_date": "2026-12-29",
-        "change_1d_pct": -0.9655577579216978,
-        "return_1w_pct": -0.05812992786515814,
-        "return_3m_pct": -2.188441937053953,
-        "relative_return_3m_pts": 1.1522485216131972,
-        "distance_200d_pct": 14.665195085435489,
-        "drawdown_1y_pct": -7.069029930471416,
-        "volume_balance": 0.13033721630339457,
-        "mood": 58.28,
+        "price": 705.1900024414062,
+        "price_date": "2026-12-30",
+        "change_1d_pct": -2.337724141924258,
+        "return_1w_pct": -3.667829133907574,
+        "return_3m_pct": -2.682224146780976,
+        "relative_return_3m_pts": 1.3356170449335458,
+        "distance_200d_pct": 11.914178736370173,
+        "drawdown_1y_pct": -9.241499653111196,
+        "volume_balance": 0.0315111227071115,
+        "mood": 55.78,
         "history": [
-          {
-            "date": "2026-07-01",
-            "close": 612.9099731445312,
-            "pressure": 45.41
-          },
           {
             "date": "2026-07-02",
             "close": 582.9000244140625,
@@ -2923,7 +2918,7 @@
           {
             "date": "2026-07-06",
             "close": 600.2899780273438,
-            "pressure": 39.65
+            "pressure": 39.64
           },
           {
             "date": "2026-07-07",
@@ -3539,9 +3534,14 @@
             "date": "2026-12-29",
             "close": 722.0700073242188,
             "pressure": 58.28
+          },
+          {
+            "date": "2026-12-30",
+            "close": 705.1900024414062,
+            "pressure": 55.78
           }
         ],
-        "market_cap": 1845785166695.903
+        "market_cap": 1802635712608.823
       },
       "financials": {
         "period_end": "2026-09-30",
@@ -3596,11 +3596,11 @@
         "revision_90d_pct": -0.9053386327139238
       },
       "previous_observation": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "period_end": "2026-09-30",
         "revenue": 241606000000.0,
         "operating_margin_pct": 32.85514432588595,
-        "mood": 62.4
+        "mood": 56.0
       }
     },
     {
@@ -3616,25 +3616,20 @@
       "question": "Can ecosystem cash generation support the growth expectations embedded in the share price?",
       "countercase": "Buybacks can support EPS while underlying demand slows; services economics may face regulatory pressure.",
       "invalidation": "Reassess if installed-base monetization weakens alongside sustained device demand deterioration.",
-      "collected_at": "2026-12-30T18:00:00+00:00",
+      "collected_at": "2026-12-31T03:07:03+00:00",
       "status": "available",
       "market": {
-        "price": 343.3999938964844,
-        "price_date": "2026-12-29",
-        "change_1d_pct": -0.10472883957214352,
-        "return_1w_pct": 0.4064162133184057,
-        "return_3m_pct": 4.329362230176881,
-        "relative_return_3m_pts": 7.670052688844031,
-        "distance_200d_pct": 9.765435639007936,
-        "drawdown_1y_pct": -4.22268485736944,
-        "volume_balance": -0.14031877815411883,
-        "mood": 62.47,
+        "price": 339.9800109863281,
+        "price_date": "2026-12-30",
+        "change_1d_pct": -0.9959181627671176,
+        "return_1w_pct": -0.4567539730527814,
+        "return_3m_pct": 2.16753970107062,
+        "relative_return_3m_pts": 6.185380892785142,
+        "distance_200d_pct": 8.519978972745124,
+        "drawdown_1y_pct": -5.176548534685588,
+        "volume_balance": -0.12899673777441803,
+        "mood": 59.43,
         "history": [
-          {
-            "date": "2026-07-01",
-            "close": 294.3800048828125,
-            "pressure": 65.27
-          },
           {
             "date": "2026-07-02",
             "close": 308.6300048828125,
@@ -4259,9 +4254,14 @@
             "date": "2026-12-29",
             "close": 343.3999938964844,
             "pressure": 62.47
+          },
+          {
+            "date": "2026-12-30",
+            "close": 339.9800109863281,
+            "pressure": 59.43
           }
         ],
-        "market_cap": 4990351505723.617
+        "market_cap": 4940651720615.33
       },
       "financials": {
         "period_end": "2026-09-30",
@@ -4316,11 +4316,11 @@
         "revision_90d_pct": -2.178477714513567
       },
       "previous_observation": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "period_end": "2026-09-30",
         "revenue": 478834000000.0,
         "operating_margin_pct": 33.00997840587761,
-        "mood": 60.76
+        "mood": 60.38
       }
     },
     {
@@ -4336,25 +4336,20 @@
       "question": "How much of today's valuation depends on businesses that have yet to demonstrate durable cash flows?",
       "countercase": "A model anchored to current operations may miss successful autonomy or robotics commercialization. Those outcomes need separate evidence and scenarios.",
       "invalidation": "Reassess if core cash generation deteriorates while future-business assumptions become harder to substantiate.",
-      "collected_at": "2026-12-30T18:00:00+00:00",
+      "collected_at": "2026-12-31T03:07:03+00:00",
       "status": "available",
       "market": {
-        "price": 384.239990234375,
-        "price_date": "2026-12-29",
-        "change_1d_pct": -0.4120976578353197,
-        "return_1w_pct": -1.8644373885764343,
-        "return_3m_pct": 8.899216138301602,
-        "relative_return_3m_pts": 12.239906596968753,
-        "distance_200d_pct": 1.426218165414217,
-        "drawdown_1y_pct": -16.404147161063275,
-        "volume_balance": -0.01167626324563918,
-        "mood": 66.14,
+        "price": 387.5400085449219,
+        "price_date": "2026-12-30",
+        "change_1d_pct": 0.8588430133297686,
+        "return_1w_pct": -1.1780893191668196,
+        "return_3m_pct": 9.2246586092668,
+        "relative_return_3m_pts": 13.242499800981323,
+        "distance_200d_pct": 2.308139484968863,
+        "drawdown_1y_pct": -14.719535507988102,
+        "volume_balance": -0.036663841365957364,
+        "mood": 67.36,
         "history": [
-          {
-            "date": "2026-07-01",
-            "close": 425.29998779296875,
-            "pressure": 59.5
-          },
           {
             "date": "2026-07-02",
             "close": 393.45001220703125,
@@ -4978,10 +4973,15 @@
           {
             "date": "2026-12-29",
             "close": 384.239990234375,
-            "pressure": 66.14
+            "pressure": 66.13
+          },
+          {
+            "date": "2026-12-30",
+            "close": 387.5400085449219,
+            "pressure": 67.36
           }
         ],
-        "market_cap": 1518807678445.426
+        "market_cap": 1531851867120.008
       },
       "financials": {
         "period_end": "2026-09-30",
@@ -5036,11 +5036,11 @@
         "revision_90d_pct": -4.375520104817724
       },
       "previous_observation": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "period_end": "2026-09-30",
         "revenue": 103570000000.0,
         "operating_margin_pct": 3.5029448682050788,
-        "mood": 61.52
+        "mood": 62.56
       }
     }
   ]
