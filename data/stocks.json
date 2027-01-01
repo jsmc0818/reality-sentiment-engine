@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "methodology": "expectations-v1",
-  "generated_at": "2027-01-01T03:17:29+00:00",
+  "generated_at": "2027-01-01T18:30:19+00:00",
   "stocks": [
     {
       "symbol": "MSFT",
@@ -16,7 +16,7 @@
       "question": "Can cloud and AI demand earn an adequate return on the infrastructure required to serve it?",
       "countercase": "Strong revenue growth can coexist with weaker owner cash flow when capital spending and depreciation rise.",
       "invalidation": "Reassess if cloud growth weakens while infrastructure commitments and cash outflows keep rising.",
-      "collected_at": "2027-01-01T03:17:29+00:00",
+      "collected_at": "2027-01-01T18:30:19+00:00",
       "status": "available",
       "market": {
         "price": 457.30999755859375,
@@ -736,7 +736,7 @@
       "question": "How much durable demand remains after the current infrastructure buildout?",
       "countercase": "Exceptional current margins and growth may normalize as customers improve utilization or deploy alternative chips.",
       "invalidation": "Reassess if customer spending slows, inventory builds, or pricing power deteriorates across product cycles.",
-      "collected_at": "2027-01-01T03:17:29+00:00",
+      "collected_at": "2027-01-01T18:30:19+00:00",
       "status": "available",
       "market": {
         "price": 134.85000610351562,
@@ -1456,7 +1456,7 @@
       "question": "Can AI investment defend search economics while expanding cloud profit?",
       "countercase": "Cheap-looking earnings can be misleading if AI changes search monetization or materially increases the cost per query.",
       "invalidation": "Reassess if search economics weaken persistently or capital intensity rises without corresponding cash generation.",
-      "collected_at": "2027-01-01T03:17:29+00:00",
+      "collected_at": "2027-01-01T18:30:19+00:00",
       "status": "available",
       "market": {
         "price": 281.25,
@@ -1465,8 +1465,8 @@
         "return_1w_pct": -2.822891662180904,
         "return_3m_pct": -16.784831724049255,
         "relative_return_3m_pts": -11.78195231882978,
-        "distance_200d_pct": -15.5540966625747,
-        "drawdown_1y_pct": -30.004443077343723,
+        "distance_200d_pct": -15.554096778640957,
+        "drawdown_1y_pct": -30.00443776117797,
         "volume_balance": -0.2107983012587417,
         "mood": 20.23,
         "history": [
@@ -2176,7 +2176,7 @@
       "question": "Can cloud and advertising profits fund growth while retail efficiency improves?",
       "countercase": "Consolidated margins can conceal very different businesses; lease obligations and capital spending can absorb operating gains.",
       "invalidation": "Reassess if AWS returns weaken and retail cash generation fails to offset investment requirements.",
-      "collected_at": "2027-01-01T03:17:29+00:00",
+      "collected_at": "2027-01-01T18:30:19+00:00",
       "status": "available",
       "market": {
         "price": 270.0199890136719,
@@ -2896,7 +2896,7 @@
       "question": "Will AI-driven monetization justify the growing investment base?",
       "countercase": "Better ad performance may already be priced in while infrastructure spending and speculative projects reduce cash available to owners.",
       "invalidation": "Reassess if ad growth and monetization weaken while investment commitments continue to expand.",
-      "collected_at": "2027-01-01T03:17:29+00:00",
+      "collected_at": "2027-01-01T18:30:19+00:00",
       "status": "available",
       "market": {
         "price": 703.1300048828125,
@@ -2905,7 +2905,7 @@
         "return_1w_pct": -3.7098363379774013,
         "return_3m_pct": -3.0667542201001763,
         "relative_return_3m_pts": 1.9361251851192973,
-        "distance_200d_pct": 11.514685132706258,
+        "distance_200d_pct": 11.51468534859925,
         "drawdown_1y_pct": -9.506622936891373,
         "volume_balance": 0.023847913814224977,
         "mood": 55.77,
@@ -3616,7 +3616,7 @@
       "question": "Can ecosystem cash generation support the growth expectations embedded in the share price?",
       "countercase": "Buybacks can support EPS while underlying demand slows; services economics may face regulatory pressure.",
       "invalidation": "Reassess if installed-base monetization weakens alongside sustained device demand deterioration.",
-      "collected_at": "2027-01-01T03:17:29+00:00",
+      "collected_at": "2027-01-01T18:30:19+00:00",
       "status": "available",
       "market": {
         "price": 337.3299865722656,
@@ -3625,7 +3625,7 @@
         "return_1w_pct": -1.4893573029814644,
         "return_3m_pct": 2.199772774930686,
         "relative_return_3m_pts": 7.20265218015016,
-        "distance_200d_pct": 7.530383718000122,
+        "distance_200d_pct": 7.530383299575227,
         "drawdown_1y_pct": -5.915663933499015,
         "volume_balance": -0.12413589865672223,
         "mood": 59.85,
@@ -4336,7 +4336,7 @@
       "question": "How much of today's valuation depends on businesses that have yet to demonstrate durable cash flows?",
       "countercase": "A model anchored to current operations may miss successful autonomy or robotics commercialization. Those outcomes need separate evidence and scenarios.",
       "invalidation": "Reassess if core cash generation deteriorates while future-business assumptions become harder to substantiate.",
-      "collected_at": "2027-01-01T03:17:29+00:00",
+      "collected_at": "2027-01-01T18:30:19+00:00",
       "status": "available",
       "market": {
         "price": 389.989990234375,
